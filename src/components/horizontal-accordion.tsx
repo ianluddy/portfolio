@@ -146,9 +146,9 @@ export function HorizontalAccordion() {
                 <span className="text-[10px] font-light tracking-[0.18em] text-subtle uppercase flex-1">
                   <ScrambleText text={label} delay={350 + i * 200} duration={Math.max(800, label.length * 80)} />
                 </span>
-                <span className={`text-subtle text-sm flex-none transition-transform ${isActive ? "rotate-45" : ""}`}>
-                  +
-                </span>
+                {!isActive && (
+                  <span className="text-subtle text-sm flex-none">+</span>
+                )}
               </button>
 
               <div
