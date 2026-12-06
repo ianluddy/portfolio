@@ -190,10 +190,13 @@ export function PanelProjects({ isActive }: { isActive?: boolean }) {
   }, [isActive]);
 
   return (
-    <div className="px-6 pt-6 pb-10 md:px-14 md:pt-10 md:pb-14">
-      <h2 className="font-black text-[clamp(56px,9vw,140px)] leading-[0.85] tracking-[-0.055em] border-b-2 border-foreground pb-4">
-        Projects
-      </h2>
+    <div className="px-6 pt-1 pb-10 md:px-14 md:pt-10 md:pb-14">
+      {/* On mobile the tab row is the heading, so only the rule shows here */}
+      <div className="border-b-2 border-foreground md:pb-4">
+        <h2 className="sr-only md:not-sr-only font-black text-[clamp(56px,9vw,140px)] leading-[0.85] tracking-[-0.055em]">
+          Projects
+        </h2>
+      </div>
 
       <ol>
         {projects.map((project, i) => {

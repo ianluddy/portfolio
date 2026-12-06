@@ -2,10 +2,12 @@
 
 import { useEffect, useState } from "react";
 import { useTheme } from "next-themes";
+import { Moon, Sun } from "lucide-react";
 
 /**
- * Light / dark switch. Desktop: pinned to the bottom of the left tab column.
- * Mobile: a square button fixed to the bottom-right corner.
+ * Sun / moon switch. The knob slides to the sun in light mode and to the moon
+ * in dark mode. Desktop: pinned to the foot of the left tab column.
+ * Mobile: fixed to the bottom-right corner.
  */
 export function ThemeToggle() {
   const { resolvedTheme, setTheme } = useTheme();
@@ -14,22 +16,32 @@ export function ThemeToggle() {
   useEffect(() => setMounted(true), []);
 
   const isDark = mounted && resolvedTheme === "dark";
-  const next = isDark ? "light" : "dark";
 
   return (
     <button
       type="button"
-      onClick={() => setTheme(next)}
-      aria-label={`Switch to ${next} mode`}
-      title={`Switch to ${next} mode`}
-      className="fixed z-50 bottom-5 right-5 md:right-auto md:left-0 md:bottom-6 md:w-[72px] flex items-center justify-center gap-2 cursor-pointer group"
+      role="switch"
+      aria-checked={isDark}
+      aria-label="Dark mode"
+      title={isDark ? "Switch to light mode" : "Switch to dark mode"}
+      onClick={() => setTheme(isDark ? "light" : "dark")}
+      className="group fixed z-50 bottom-5 right-5 md:right-auto md:left-[8px] md:bottom-6 cursor-pointer"
     >
-      <span className="relative block w-10 h-10 md:w-9 md:h-9 border-2 border-foreground bg-background overflow-hidden transition-colors group-hover:border-accent">
-        {/* Half-filled square: the filled half swaps sides with the mode */}
+      <span className="relative flex items-center w-[56px] h-[30px] rounded-full border-2 border-foreground bg-background transition-colors group-hover:border-accent">
+        {/* Track icons */}
+        <Sun className="absolute left-[5px] w-4 h-4" strokeWidth={2.25} aria-hidden />
+        <Moon className="absolute right-[5px] w-4 h-4" strokeWidth={2.25} aria-hidden />
+        {/* Sliding knob covers the inactive side and shows the active icon in reverse */}
         <span
-          className="absolute inset-y-0 w-1/2 bg-foreground transition-[left] duration-300 ease-[cubic-bezier(.4,0,.2,1)] group-hover:bg-accent"
-          style={{ left: isDark ? "50%" : "0%" }}
-        />
+          className="absolute top-[1px] w-[24px] h-[24px] rounded-full bg-foreground text-background grid place-items-center transition-[left,background-color] duration-300 ease-[cubic-bezier(.4,0,.2,1)] group-hover:bg-accent"
+          style={{ left: isDark ? "27px" : "1px" }}
+        >
+          {isDark ? (
+            <Moon className="w-3.5 h-3.5" strokeWidth={2.5} aria-hidden />
+          ) : (
+            <Sun className="w-3.5 h-3.5" strokeWidth={2.5} aria-hidden />
+          )}
+        </span>
       </span>
     </button>
   );

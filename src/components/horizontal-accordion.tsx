@@ -139,20 +139,20 @@ export function HorizontalAccordion() {
           return (
             <div key={id} className="border-b-2 border-foreground last:border-b-0">
               <button
-                className="w-full flex items-center gap-4 px-6 py-4 text-left cursor-pointer active:bg-foreground active:text-background"
+                className="w-full flex items-center gap-3 px-6 py-5 text-left cursor-pointer active:bg-foreground active:text-background"
                 onClick={() => openPanel(i)}
               >
                 <span
-                  className="text-[28px] font-black leading-none tracking-[-0.04em] flex-none"
-                  style={{ color: isActive ? "var(--accent)" : undefined }}
+                  className="w-8 text-sm font-black leading-none tabular-nums flex-none"
+                  style={{ color: isActive ? "var(--accent)" : "var(--subtle)" }}
                 >
                   {id}
                 </span>
-                <span className="label text-[13px] leading-none flex-1">
+                <span className="text-[40px] font-black leading-none tracking-[-0.045em] flex-1">
                   {label}
                 </span>
                 {!isActive && (
-                  <span className="text-xl font-medium leading-none flex-none">+</span>
+                  <span className="text-2xl font-medium leading-none flex-none">+</span>
                 )}
               </button>
 
