@@ -20,8 +20,8 @@ export function PanelHome() {
       </h1>
 
       <div className="mt-auto grid gap-8 border-t-2 border-foreground pt-5 md:grid-cols-[5fr_7fr] md:gap-12">
-        <p className="text-[clamp(24px,2.4vw,34px)] font-medium leading-[1.1] tracking-[-0.02em] max-w-[14ch]">
-          Building software at the speed of thought with AI
+        <p className="text-[clamp(24px,2.4vw,34px)] font-medium leading-[1.1] tracking-[-0.02em] max-w-[22ch]">
+          Web engineering for products used by millions — Salesforce, Fin, Intercom, Zendesk.
         </p>
 
         <dl>
