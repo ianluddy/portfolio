@@ -5,6 +5,7 @@ import { PanelHome } from "./panel-home";
 import { PanelAbout } from "./panel-about";
 import { PanelProjects } from "./panel-projects";
 import { PanelExperience } from "./panel-experience";
+import { ThemeToggle } from "./theme-toggle";
 
 const COLLAPSED_PX = 72;
 const DESKTOP_ANIM_MS = 390;
@@ -138,8 +139,9 @@ export function HorizontalAccordion() {
 
           return (
             <div key={id} className="border-b-2 border-foreground last:border-b-0">
+              <div className="flex items-center">
               <button
-                className="w-full flex items-center gap-3 px-6 py-5 text-left cursor-pointer active:bg-foreground active:text-background"
+                className={`flex-1 min-w-0 flex items-center gap-3 pl-6 ${i === 0 ? "pr-4" : "pr-6"} py-5 text-left cursor-pointer active:bg-foreground active:text-background`}
                 onClick={() => openPanel(i)}
               >
                 <span
@@ -155,6 +157,12 @@ export function HorizontalAccordion() {
                   <span className="text-2xl font-medium leading-none flex-none">+</span>
                 )}
               </button>
+                {i === 0 && (
+                  <div className="pr-6">
+                    <ThemeToggle variant="inline" />
+                  </div>
+                )}
+              </div>
 
               <div
                 style={{

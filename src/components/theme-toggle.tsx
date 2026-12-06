@@ -6,10 +6,11 @@ import { Moon, Sun } from "lucide-react";
 
 /**
  * Sun / moon switch. The knob slides to the sun in light mode and to the moon
- * in dark mode. Desktop: pinned to the foot of the left tab column.
- * Mobile: fixed to the bottom-right corner.
+ * in dark mode.
+ * - "fixed" (default, desktop only): pinned to the foot of the left tab column.
+ * - "inline": sits in normal flow — used at the end of the mobile Home tab row.
  */
-export function ThemeToggle() {
+export function ThemeToggle({ variant = "fixed" }: { variant?: "fixed" | "inline" }) {
   const { resolvedTheme, setTheme } = useTheme();
   const [mounted, setMounted] = useState(false);
   // eslint-disable-next-line react-hooks/set-state-in-effect -- standard next-themes hydration guard
@@ -25,7 +26,9 @@ export function ThemeToggle() {
       aria-label="Dark mode"
       title={isDark ? "Switch to light mode" : "Switch to dark mode"}
       onClick={() => setTheme(isDark ? "light" : "dark")}
-      className="group fixed z-50 bottom-5 right-5 md:right-auto md:left-[8px] md:bottom-6 cursor-pointer"
+      className={`group cursor-pointer ${
+        variant === "fixed" ? "hidden md:block fixed z-50 left-[8px] bottom-6" : "block flex-none"
+      }`}
     >
       <span className="relative flex items-center w-[56px] h-[30px] rounded-full border-2 border-foreground bg-background transition-colors group-hover:border-accent">
         {/* Track icons */}
