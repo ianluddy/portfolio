@@ -25,16 +25,16 @@ export function PanelHome() {
         </p>
 
         <dl>
-          <div className="grid grid-cols-[96px_1fr] md:grid-cols-[110px_1fr] border-b border-foreground py-2.5">
-            <dt className="label text-subtle pt-0.5">Status</dt>
+          <div className="md:grid md:grid-cols-[110px_1fr] md:border-b border-foreground py-1.5 md:py-2.5">
+            <dt className="sr-only md:not-sr-only label text-subtle pt-0.5">Status</dt>
             <dd className="text-sm font-medium">
               <span className="inline-block w-2 h-2 rounded-full bg-accent mr-2 align-middle" />
               Available for contract work
             </dd>
           </div>
           {links.map(({ label, text, href }) => (
-            <div key={label} className="grid grid-cols-[96px_1fr] md:grid-cols-[110px_1fr] border-b border-foreground py-2.5">
-              <dt className="label text-subtle pt-0.5">{label}</dt>
+            <div key={label} className="md:grid md:grid-cols-[110px_1fr] md:border-b border-foreground py-1.5 md:py-2.5">
+              <dt className="sr-only md:not-sr-only label text-subtle pt-0.5">{label}</dt>
               <dd className="text-sm font-medium">
                 <a
                   href={href}
