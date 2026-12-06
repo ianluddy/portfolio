@@ -13,24 +13,14 @@ interface Project {
 
 const projects: Project[] = [
   {
-    title: "Cuplift",
-    url: "https://cuplift.app/",
-    urlLabel: "cuplift.app",
-    tagline: "AI-powered filter coffee brewing companion",
+    title: "Zendesk",
+    url: "https://www.zendesk.com",
+    urlLabel: "zendesk.com",
+    tagline: "Marketing site for Zendesk — 2M monthly visitors across 16 languages",
     description: [
-      "A filter coffee companion app — import coffees by pasting a roaster URL or photographing the bag (Claude vision reads the label), then brew, score, and let the recipe engine dial in your parameters over time. Supports AeroPress, V60, Orea, Chemex and more; tracks grind, dose, temperature, water profile, and every sensory note across your brew history.",
+      "Next.js marketing site for Zendesk's customer service and CRM platform, attracting 2 million monthly visitors across 16 localised languages — running on AWS, experimentation and personalisation via Optimizely, analytics via Hotjar, with full observability via Datadog and Sentry.",
     ],
-    stack: ["Claude Code", "Conductor", "NextJS", "React", "Tailwind CSS", "Neon Postgres", "Drizzle ORM", "Claude AI", "Vercel"],
-  },
-  {
-    title: "Fin",
-    url: "https://fin.ai",
-    urlLabel: "fin.ai",
-    tagline: "Marketing site for Intercom's AI agent — 200k monthly visitors",
-    description: [
-      "Next.js marketing site for Intercom's AI agent product, attracting 200k monthly visitors — high-velocity feature shipping with Claude Code and Conductor, experimentation with Eppo, Sanity for flexible content management, localisation for global markets through Lokalise and Lilt, and answer engine optimisation (AEO) so Fin is surfaced and cited by AI search tools like ChatGPT, Perplexity and Google AI Overviews. Hosted and deployed on Vercel, with full observability via Datadog and Sentry.",
-    ],
-    stack: ["Claude Code", "Conductor", "NextJS", "Vercel", "Tailwind", "Eppo", "Datadog", "Sentry", "Sanity", "Lokalise", "Lilt"],
+    stack: ["Claude Code", "Cursor", "NextJS", "React", "Optimizely", "Adobe Target", "Storybook", "Hotjar", "AWS", "Docker"],
   },
   {
     title: "Intercom",
@@ -43,24 +33,64 @@ const projects: Project[] = [
     stack: ["Claude Code", "Conductor", "NextJS", "Vercel", "Tailwind", "Eppo", "Datadog", "Sentry", "Contentful"],
   },
   {
-    title: "Zendesk",
-    url: "https://www.zendesk.com",
-    urlLabel: "zendesk.com",
-    tagline: "Marketing site for Zendesk — 2M monthly visitors across 16 languages",
+    title: "Fin",
+    url: "https://fin.ai",
+    urlLabel: "fin.ai",
+    tagline: "Marketing site for Intercom's AI agent — 200k monthly visitors",
     description: [
-      "Next.js marketing site for Zendesk's customer service and CRM platform, attracting 2 million monthly visitors across 16 localised languages — running on AWS, experimentation and personalisation via Optimizely, analytics via Hotjar, with full observability via Datadog and Sentry.",
+      "Next.js marketing site for Intercom's AI agent product, attracting 200k monthly visitors — high-velocity feature shipping with Claude Code and Conductor, experimentation with Eppo, Sanity for flexible content management, localisation for global markets through Lokalise and Lilt, and answer engine optimisation (AEO) so Fin is surfaced and cited by AI search tools like ChatGPT, Perplexity and Google AI Overviews. Hosted and deployed on Vercel, with full observability via Datadog and Sentry.",
     ],
-    stack: ["Claude Code", "Cursor", "NextJS", "React", "Optimizely", "Adobe Target", "Storybook", "Hotjar", "AWS", "Docker"],
+    stack: ["Claude Code", "Conductor", "NextJS", "Vercel", "Tailwind", "Eppo", "Datadog", "Sentry", "Sanity", "Lokalise", "Lilt"],
   },
   {
-    title: "Dylan Luddy",
-    url: "https://www.dylanluddy.com",
-    urlLabel: "dylanluddy.com",
-    tagline: "Portfolio site for a digital marketer in London",
+    title: "Enterprise Ireland",
+    url: "https://www.enterprise-ireland.com/",
+    urlLabel: "enterprise-ireland.com",
+    tagline: "WordPress marketing site for Enterprise Ireland — ~150k monthly visitors",
     description: [
-      "Portfolio site for Dylan Luddy, a digital marketer based in London, showcasing his experience across SEO, paid media, and growth strategy — built with Next.js, Tailwind CSS, and Sanity CMS on Vercel.",
+      "WordPress marketing site for Enterprise Ireland, designed to promote Ireland's export strengths and connect Irish businesses with international markets.",
     ],
-    stack: ["Claude Code", "Claude Design", "NextJS", "React", "Tailwind CSS", "Sanity CMS", "Vercel"],
+    stack: ["PHP", "WordPress", "WPML", "WPEngine", "AWS", "Docker"],
+  },
+  {
+    title: "Weir & Sons",
+    url: "https://weirandsons.ie",
+    urlLabel: "weirandsons.ie",
+    tagline: "eCommerce for a renowned Irish jeweller — ~60k monthly visitors",
+    description: [
+      "eCommerce site for weirandsons.ie, a renowned Irish jewellery retailer, combining WordPress for the frontend with Magento for the backend.",
+    ],
+    stack: ["PHP", "WordPress", "WPEngine", "Magento"],
+  },
+  {
+    title: "Qualio",
+    url: "https://www.qualio.com/",
+    urlLabel: "qualio.com",
+    tagline: "SaaS Quality Management for pharma and life sciences — ~50k monthly visitors",
+    description: [
+      "SaaS Quality Management platform built on the Pyramid framework for organisations in regulated industries like Pharma and Life Sciences.",
+    ],
+    stack: ["Python", "Pyramid", "PostgreSQL", "Gunicorn", "Nginx", "CircleCI", "AWS", "Docker"],
+  },
+  {
+    title: "DPD",
+    url: "https://dpd.ie/",
+    urlLabel: "dpd.ie",
+    tagline: "Delivery management portal — ~25k monthly visitors",
+    description: [
+      "Delivery management web app integrated with DPD's portal backend — now used by thousands of people every week.",
+    ],
+    stack: [".NET", "Microsoft IIS", "SQL Server", "Postman"],
+  },
+  {
+    title: "Health Connect",
+    url: "https://healthconnect.ie",
+    urlLabel: "healthconnect.ie",
+    tagline: "Healthcare access platform for minority communities in Ireland — ~2k monthly visitors",
+    description: [
+      "Health Connect is a multilingual WordPress platform making healthcare services accessible to minority and vulnerable communities across Ireland, with WPML-powered support for Polish, Chinese, Russian, and Arabic, plus Google Maps integration for service locations.",
+    ],
+    stack: ["PHP", "WordPress", "Bootstrap", "Fontawesome", "AWS", "Docker"],
   },
   {
     title: "Screenwriter",
@@ -73,6 +103,26 @@ const projects: Project[] = [
     stack: ["Python", "MongoDB", "Bootstrap", "AWS", "Docker", "Flask", "Django", "SQLAlchemy", "Handlebars"],
   },
   {
+    title: "Cuplift",
+    url: "https://cuplift.app/",
+    urlLabel: "cuplift.app",
+    tagline: "AI-powered filter coffee brewing companion",
+    description: [
+      "A filter coffee companion app — import coffees by pasting a roaster URL or photographing the bag (Claude vision reads the label), then brew, score, and let the recipe engine dial in your parameters over time. Supports AeroPress, V60, Orea, Chemex and more; tracks grind, dose, temperature, water profile, and every sensory note across your brew history.",
+    ],
+    stack: ["Claude Code", "Conductor", "NextJS", "React", "Tailwind CSS", "Neon Postgres", "Drizzle ORM", "Claude AI", "Vercel"],
+  },
+  {
+    title: "Dylan Luddy",
+    url: "https://www.dylanluddy.com",
+    urlLabel: "dylanluddy.com",
+    tagline: "Portfolio site for a digital marketer in London",
+    description: [
+      "Portfolio site for Dylan Luddy, a digital marketer based in London, showcasing his experience across SEO, paid media, and growth strategy — built with Next.js, Tailwind CSS, and Sanity CMS on Vercel.",
+    ],
+    stack: ["Claude Code", "Claude Design", "NextJS", "React", "Tailwind CSS", "Sanity CMS", "Vercel"],
+  },
+  {
     title: "Ian & Claire",
     url: "https://ianandclaire.vercel.app/",
     urlLabel: "ianandclaire.com",
@@ -83,26 +133,6 @@ const projects: Project[] = [
     stack: ["NextJS", "React", "Google Fonts", "Google Forms", "Etsy"],
   },
   {
-    title: "Enterprise Ireland",
-    url: "https://www.enterprise-ireland.com/",
-    urlLabel: "enterprise-ireland.com",
-    tagline: "WordPress marketing site for Enterprise Ireland",
-    description: [
-      "WordPress marketing site for Enterprise Ireland, designed to promote Ireland's export strengths and connect Irish businesses with international markets.",
-    ],
-    stack: ["PHP", "WordPress", "WPML", "WPEngine", "AWS", "Docker"],
-  },
-  {
-    title: "Health Connect",
-    url: "https://healthconnect.ie",
-    urlLabel: "healthconnect.ie",
-    tagline: "Healthcare access platform for minority communities in Ireland",
-    description: [
-      "Health Connect is a multilingual WordPress platform making healthcare services accessible to minority and vulnerable communities across Ireland, with WPML-powered support for Polish, Chinese, Russian, and Arabic, plus Google Maps integration for service locations.",
-    ],
-    stack: ["PHP", "WordPress", "Bootstrap", "Fontawesome", "AWS", "Docker"],
-  },
-  {
     title: "Baked Goodes",
     url: "https://bakedgoodes.vercel.app/",
     urlLabel: "bakedgoodes.ie",
@@ -111,36 +141,6 @@ const projects: Project[] = [
       "Fast, responsive Next.js site for a baking business, with Formik-powered order and inquiry forms and Sentry for error tracking.",
     ],
     stack: ["NextJS", "React", "Google Fonts", "Google Maps", "Sentry", "Formik", "Etsy"],
-  },
-  {
-    title: "Qualio",
-    url: "https://www.qualio.com/",
-    urlLabel: "qualio.com",
-    tagline: "SaaS Quality Management for pharma and life sciences",
-    description: [
-      "SaaS Quality Management platform built on the Pyramid framework for organisations in regulated industries like Pharma and Life Sciences.",
-    ],
-    stack: ["Python", "Pyramid", "PostgreSQL", "Gunicorn", "Nginx", "CircleCI", "AWS", "Docker"],
-  },
-  {
-    title: "DPD",
-    url: "https://dpd.ie/",
-    urlLabel: "dpd.ie",
-    tagline: "Delivery management portal used by thousands weekly",
-    description: [
-      "Delivery management web app integrated with DPD's portal backend — now used by thousands of people every week.",
-    ],
-    stack: [".NET", "Microsoft IIS", "SQL Server", "Postman"],
-  },
-  {
-    title: "Weir & Sons",
-    url: "https://weirandsons.ie",
-    urlLabel: "weirandsons.ie",
-    tagline: "eCommerce for a renowned Irish jeweller",
-    description: [
-      "eCommerce site for weirandsons.ie, a renowned Irish jewellery retailer, combining WordPress for the frontend with Magento for the backend.",
-    ],
-    stack: ["PHP", "WordPress", "WPEngine", "Magento"],
   },
   {
     title: "Health Services Staffs Credit Union",
