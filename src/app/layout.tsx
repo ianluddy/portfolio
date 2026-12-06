@@ -1,20 +1,12 @@
 import type { Metadata } from "next";
-import { DM_Sans, EB_Garamond } from "next/font/google";
+import { Inter_Tight } from "next/font/google";
 import "./globals.css";
 
-const dmSans = DM_Sans({
+const interTight = Inter_Tight({
   subsets: ["latin"],
   display: "swap",
-  weight: ["300", "400"],
+  weight: ["400", "500", "700", "800", "900"],
   variable: "--font-body",
-});
-
-const ebGaramond = EB_Garamond({
-  subsets: ["latin"],
-  display: "swap",
-  weight: ["400", "500", "600", "700", "800"],
-  style: ["normal", "italic"],
-  variable: "--font-display",
 });
 
 export const metadata: Metadata = {
@@ -52,7 +44,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`dark ${dmSans.variable} ${ebGaramond.variable}`}
+      className={interTight.variable}
     >
       <body>
         {children}

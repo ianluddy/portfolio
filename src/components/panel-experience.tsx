@@ -76,47 +76,35 @@ const timeline = [
 
 export function PanelExperience() {
   return (
-    <div className="h-full flex flex-col p-8 md:p-16">
-      <div className="flex-1 overflow-y-auto">
-        {timeline.map((item, i) => {
-          return (
-            <div key={i} className="py-1.5 md:py-4 flex flex-col gap-1">
-              <div className="flex flex-col md:flex-row md:items-baseline gap-1 md:gap-0">
-                <div className="md:w-56 flex-none">
-                  <a
-                    href={item.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-sm text-accent hover:text-foreground transition-colors"
-                  >
-                    {item.company}
-                  </a>
-                </div>
-                <div className="flex-1 text-sm text-muted">
-                  {item.role}
-                </div>
-                <div className="hidden md:block md:w-48 flex-none text-right">
-                  <span className="text-[10px] tracking-widest text-subtle uppercase">
-                    {item.date} – {item.endDate}
-                  </span>
-                </div>
-              </div>
-              {item.description && (
-                <div className="md:pl-56 pt-2 pb-1">
-                  <p className="text-sm leading-relaxed text-subtle max-w-2xl">
-                    {item.description}
-                  </p>
-                </div>
-              )}
-              <div className="md:hidden pb-2">
-                <span className="text-[10px] tracking-widest text-subtle uppercase">
-                  {item.date} – {item.endDate}
-                </span>
-              </div>
-            </div>
-          );
-        })}
-      </div>
+    <div className="px-6 pt-6 pb-10 md:px-14 md:pt-10 md:pb-14">
+      <h2 className="font-black text-[clamp(56px,9vw,140px)] leading-[0.85] tracking-[-0.055em] border-b-2 border-foreground pb-4">
+        Experience
+      </h2>
+
+      <ol>
+        {timeline.map((item, i) => (
+          <li
+            key={i}
+            className="grid gap-1 border-b border-foreground py-5 md:grid-cols-[150px_240px_1fr] md:gap-x-8 md:gap-y-1.5"
+          >
+            <span className="label text-subtle tabular-nums md:row-span-2 md:pt-2">
+              {item.date} — {item.endDate}
+            </span>
+            <a
+              href={item.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-[22px] font-extrabold leading-tight tracking-[-0.02em] hover:text-accent transition-colors md:row-span-2"
+            >
+              {item.company}
+            </a>
+            <span className="text-sm font-medium text-accent md:pt-1.5">{item.role}</span>
+            {item.description && (
+              <p className="text-sm leading-[1.55] text-muted max-w-[68ch]">{item.description}</p>
+            )}
+          </li>
+        ))}
+      </ol>
     </div>
   );
 }

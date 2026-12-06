@@ -1,57 +1,52 @@
-"use client";
-
-import { ScrambleText } from "@/components/scramble-text";
-import { ScrambleParagraph } from "@/components/scramble-paragraph";
+const links = [
+  { label: "Email", text: "ianluddy@gmail.com", href: "mailto:ianluddy@gmail.com" },
+  { label: "GitHub", text: "github.com/ianluddy", href: "https://github.com/ianluddy" },
+  { label: "LinkedIn", text: "linkedin.com/in/ianluddy", href: "https://ie.linkedin.com/in/ianluddy" },
+];
 
 export function PanelHome() {
   return (
-    <div className="min-h-[calc(100svh-210px)] md:h-full flex flex-col justify-between p-8 md:p-16">
-      <div className="space-y-3 md:space-y-5">
-        <div className="space-y-2">
-          <h1 className="font-display text-7xl lg:text-8xl font-bold leading-[0.9] tracking-tight uppercase text-muted">
-            <ScrambleText text="Ian" delay={0} duration={600} /><br />
-            <ScrambleText text="Luddy" delay={200} duration={900} />
-          </h1>
-        </div>
-
-        <ScrambleParagraph
-          text="Building software at the speed of thought with AI"
-          delay={500}
-          duration={1600}
-          className="text-sm leading-relaxed text-muted max-w-sm"
-        >
-          Building software at the speed of thought with AI
-        </ScrambleParagraph>
-
-        <div className="space-y-1 text-[10px] tracking-[0.2em] text-subtle uppercase">
-          <p><ScrambleText text="Galway, Ireland" delay={900} duration={700} /></p>
-          <p><ScrambleText text="Available for contract work" delay={1100} duration={1000} /></p>
-        </div>
+    <div className="min-h-[calc(100svh-260px)] md:min-h-full flex flex-col px-6 pt-6 pb-10 md:px-14 md:pt-10 md:pb-14">
+      <div className="label flex justify-between gap-4 border-b-2 border-foreground pb-2.5">
+        <span>Software Builder</span>
+        <span className="hidden sm:inline">Since 2008</span>
+        <span>Galway, Ireland</span>
       </div>
 
-      <div className="flex flex-col gap-2.5 mt-12">
-        <a
-          href="mailto:ianluddy@gmail.com"
-          className="text-[10px] tracking-widest text-accent hover:text-foreground transition-colors uppercase"
-        >
-          <ScrambleText text="ianluddy@gmail.com" delay={1400} duration={800} />
-        </a>
-        <a
-          href="https://github.com/ianluddy"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="text-[10px] tracking-widest text-accent hover:text-foreground transition-colors uppercase"
-        >
-          <ScrambleText text="github.com/ianluddy" delay={1600} duration={800} />
-        </a>
-        <a
-          href="https://ie.linkedin.com/in/ianluddy"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="text-[10px] tracking-widest text-accent hover:text-foreground transition-colors uppercase"
-        >
-          <ScrambleText text="linkedin.com/in/ianluddy" delay={1800} duration={900} />
-        </a>
+      <h1 className="font-black text-[clamp(84px,15vw,230px)] leading-[0.82] tracking-[-0.045em] mt-7 mb-10 -ml-[0.04em]">
+        Ian
+        <br />
+        Luddy<span className="text-accent">.</span>
+      </h1>
+
+      <div className="mt-auto grid gap-8 border-t-2 border-foreground pt-5 md:grid-cols-[5fr_7fr] md:gap-12">
+        <p className="text-[clamp(24px,2.4vw,34px)] font-medium leading-[1.1] tracking-[-0.02em] max-w-[14ch]">
+          Building software at the speed of thought with AI
+        </p>
+
+        <dl>
+          <div className="grid grid-cols-[96px_1fr] md:grid-cols-[110px_1fr] border-b border-foreground py-2.5">
+            <dt className="label text-subtle pt-0.5">Status</dt>
+            <dd className="text-sm font-medium">
+              <span className="inline-block w-2 h-2 rounded-full bg-accent mr-2 align-middle" />
+              Available for contract work
+            </dd>
+          </div>
+          {links.map(({ label, text, href }) => (
+            <div key={label} className="grid grid-cols-[96px_1fr] md:grid-cols-[110px_1fr] border-b border-foreground py-2.5">
+              <dt className="label text-subtle pt-0.5">{label}</dt>
+              <dd className="text-sm font-medium">
+                <a
+                  href={href}
+                  {...(href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                  className="hover:text-accent transition-colors"
+                >
+                  {text} <span aria-hidden>↗</span>
+                </a>
+              </dd>
+            </div>
+          ))}
+        </dl>
       </div>
     </div>
   );

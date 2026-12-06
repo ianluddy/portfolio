@@ -5,9 +5,8 @@ import { PanelHome } from "./panel-home";
 import { PanelAbout } from "./panel-about";
 import { PanelProjects } from "./panel-projects";
 import { PanelExperience } from "./panel-experience";
-import { ScrambleText } from "./scramble-text";
 
-const COLLAPSED_PX = 56;
+const COLLAPSED_PX = 72;
 const DESKTOP_ANIM_MS = 390;
 const MOBILE_ANIM_MS = 270;
 
@@ -65,7 +64,7 @@ export function HorizontalAccordion() {
           return (
             <div
               key={id}
-              className="relative h-full flex-none overflow-hidden border-r border-foreground/50 last:border-r-0"
+              className="relative h-full flex-none overflow-hidden border-r-2 border-foreground last:border-r-0"
               style={{
                 width: isActive
                   ? `calc(100vw - ${collapsedTotal}px)`
@@ -73,7 +72,7 @@ export function HorizontalAccordion() {
                 transition: "width 0.39s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.2s ease",
                 cursor: isActive ? "default" : "pointer",
                 backgroundColor: !isActive && hoveredIndex === i
-                  ? "color-mix(in srgb, var(--foreground) 4%, transparent)"
+                  ? "var(--foreground)"
                   : "transparent",
               }}
               onClick={() => { if (!isActive) { setActiveIndex(i); markVisited(i); } }}
@@ -82,24 +81,27 @@ export function HorizontalAccordion() {
             >
               {/* Collapsed tab */}
               <div
-                className="absolute top-0 left-0 flex flex-col items-center pt-6 gap-5 z-10 select-none"
+                className="absolute top-0 left-0 flex flex-col items-center pt-6 gap-6 z-10 select-none"
                 style={{
                   width: COLLAPSED_PX,
                   transition: "color 0.2s ease",
-                  color: !isActive && hoveredIndex === i ? "var(--foreground)" : "var(--subtle)",
+                  color: !isActive && hoveredIndex === i ? "var(--background)" : "var(--foreground)",
                 }}
               >
-                <span className="text-[10px] font-normal tracking-[0.15em]">
-                  <ScrambleText text={id} delay={200 + i * 200} duration={700} />
+                <span
+                  className="text-[28px] font-black leading-none tracking-[-0.04em]"
+                  style={{ color: isActive ? "var(--accent)" : undefined }}
+                >
+                  {id}
                 </span>
                 <span
-                  className="text-xs font-normal tracking-[0.18em] uppercase"
+                  className="label text-[13px]"
                   style={{
                     writingMode: "vertical-rl",
                     transform: "rotate(180deg)",
                   }}
                 >
-                  <ScrambleText text={label} delay={350 + i * 200} duration={Math.max(800, label.length * 80)} />
+                  {label}
                 </span>
               </div>
 
@@ -135,19 +137,22 @@ export function HorizontalAccordion() {
           const isActive = activeIndex === i;
 
           return (
-            <div key={id} className="border-b border-foreground/10 last:border-b-0">
+            <div key={id} className="border-b-2 border-foreground last:border-b-0">
               <button
-                className="w-full flex items-center gap-4 px-5 py-4 text-left cursor-pointer"
+                className="w-full flex items-baseline gap-4 px-6 py-4 text-left cursor-pointer active:bg-foreground active:text-background"
                 onClick={() => openPanel(i)}
               >
-                <span className="text-[10px] font-light tracking-[0.15em] text-subtle flex-none">
-                  <ScrambleText text={id} delay={200 + i * 200} duration={700} />
+                <span
+                  className="text-[28px] font-black leading-none tracking-[-0.04em] flex-none"
+                  style={{ color: isActive ? "var(--accent)" : undefined }}
+                >
+                  {id}
                 </span>
-                <span className="text-[10px] font-light tracking-[0.18em] text-subtle uppercase flex-1">
-                  <ScrambleText text={label} delay={350 + i * 200} duration={Math.max(800, label.length * 80)} />
+                <span className="label text-[13px] flex-1">
+                  {label}
                 </span>
                 {!isActive && (
-                  <span className="text-subtle text-sm flex-none">+</span>
+                  <span className="text-xl font-medium leading-none flex-none">+</span>
                 )}
               </button>
 

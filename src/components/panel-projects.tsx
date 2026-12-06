@@ -190,25 +190,36 @@ export function PanelProjects({ isActive }: { isActive?: boolean }) {
   }, [isActive]);
 
   return (
-    <div className="h-full flex flex-col p-8 md:p-16">
-<div className="flex-1 overflow-y-auto">
+    <div className="px-6 pt-6 pb-10 md:px-14 md:pt-10 md:pb-14">
+      <h2 className="font-black text-[clamp(56px,9vw,140px)] leading-[0.85] tracking-[-0.055em] border-b-2 border-foreground pb-4">
+        Projects
+      </h2>
+
+      <ol>
         {projects.map((project, i) => {
           const isOpen = selected === i;
           return (
-            <div key={project.title}>
+            <li key={project.title} className="border-b border-foreground">
               <button
-                className="w-full flex items-start gap-6 py-4 text-left group cursor-pointer"
+                className={`group w-full grid grid-cols-[40px_1fr_auto] md:grid-cols-[64px_minmax(0,1.1fr)_1fr_32px] items-baseline gap-x-3 md:gap-x-6 py-4 text-left cursor-pointer transition-[padding,background-color,color] duration-200 ${
+                  isOpen ? "" : "hover:bg-accent hover:text-background hover:px-3"
+                }`}
                 onClick={() => setSelected(isOpen ? null : i)}
+                aria-expanded={isOpen}
               >
-                <div className="flex-1 min-w-0">
-                  <span className={`text-sm transition-colors ${isOpen ? "text-foreground" : "text-muted group-hover:text-foreground"}`}>
-                    {project.title}
-                  </span>
-                  <span className="hidden md:inline text-sm text-subtle ml-4 transition-colors group-hover:text-muted">
-                    {project.tagline}
-                  </span>
-                </div>
-                <span className={`text-foreground/50 text-xl leading-none flex-none transition-transform duration-300 ${isOpen ? "rotate-45" : "group-hover:text-foreground"}`}>
+                <span className={`text-sm font-black tabular-nums ${isOpen ? "text-accent" : "text-accent group-hover:text-background"}`}>
+                  {String(i + 1).padStart(2, "0")}
+                </span>
+                <span className="text-[clamp(28px,3.6vw,52px)] font-black leading-[0.95] tracking-[-0.045em]">
+                  {project.title}
+                </span>
+                <span className="hidden md:block text-sm font-medium">
+                  {project.tagline}
+                </span>
+                <span
+                  className={`text-2xl font-medium leading-none justify-self-end transition-transform duration-300 ${isOpen ? "rotate-45 text-accent" : ""}`}
+                  aria-hidden
+                >
                   +
                 </span>
               </button>
@@ -221,31 +232,41 @@ export function PanelProjects({ isActive }: { isActive?: boolean }) {
                 }}
               >
                 <div className="overflow-hidden">
-                  <div className="pb-8 space-y-4">
-                    <p className="text-sm text-subtle md:hidden">{project.tagline}</p>
-                    {project.description.map((p, j) => (
-                      <p key={j} className="text-sm leading-relaxed text-muted max-w-2xl">
-                        {p}
-                      </p>
-                    ))}
-                    <p className="text-[10px] tracking-widest text-subtle uppercase">
-                      {project.stack.join(" · ")}
-                    </p>
-                    <a
-                      href={project.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-block text-[10px] tracking-widest text-accent hover:text-foreground transition-colors uppercase"
-                    >
-                      {project.urlLabel} →
-                    </a>
+                  <div className="grid gap-5 pb-8 pl-[52px] md:pl-0 md:grid-cols-[64px_minmax(0,1.1fr)_1fr_32px] md:gap-x-6">
+                    <div className="space-y-4 md:col-start-2">
+                      <p className="text-sm font-medium md:hidden">{project.tagline}</p>
+                      {project.description.map((p, j) => (
+                        <p key={j} className="text-sm leading-[1.6] text-muted max-w-[62ch]">
+                          {p}
+                        </p>
+                      ))}
+                    </div>
+                    <dl className="self-start md:col-start-3 md:col-span-2">
+                      <div className="grid grid-cols-[72px_1fr] border-t border-foreground py-2.5">
+                        <dt className="label text-subtle pt-0.5">Stack</dt>
+                        <dd className="text-sm font-medium">{project.stack.join(" / ")}</dd>
+                      </div>
+                      <div className="grid grid-cols-[72px_1fr] border-y border-foreground py-2.5">
+                        <dt className="label text-subtle pt-0.5">Visit</dt>
+                        <dd className="text-sm font-medium">
+                          <a
+                            href={project.url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="hover:text-accent transition-colors"
+                          >
+                            {project.urlLabel} <span aria-hidden>↗</span>
+                          </a>
+                        </dd>
+                      </div>
+                    </dl>
                   </div>
                 </div>
               </div>
-            </div>
+            </li>
           );
         })}
-      </div>
+      </ol>
     </div>
   );
 }
