@@ -5,12 +5,21 @@ export function PanelAbout() {
     <div className="min-h-[calc(100svh-210px)] md:h-full flex flex-col justify-start p-8 md:p-16 gap-6">
       <div className="space-y-4 text-sm leading-loose text-muted max-w-lg">
         <ScrambleParagraph
-          text="I'm a full-stack software builder from Galway with a passion for coding that started in 2008. I build software the way modern engineers should: AI-first, using Claude Code for engineering, Claude Design for UI, and Conductor to parallelise multiple agents across tasks simultaneously."
+          text="I'm a full-stack engineer from Galway who's been coding since 2008. I build across the stack, from backend systems to the interfaces people use."
           delay={200}
           duration={1500}
           className="text-sm leading-loose text-muted max-w-lg"
         >
-          I'm a full-stack software builder from Galway with a passion for coding that started in 2008. I build software the way modern engineers should: AI-first, using{" "}
+          I'm a full-stack engineer from Galway who's been coding since 2008. I build across the stack, from backend systems to the interfaces people use.
+        </ScrambleParagraph>
+
+        <ScrambleParagraph
+          text="These days I work AI-first. I use Claude Code for engineering, Claude Design for UI, and Conductor to orchestrate a fleet of agents in parallel across different tasks. Directing that work frees me to go deeper on architecture and on finding the right solution to the problem. That means thinking through tradeoffs, shaping the system, and making sure what ships is solid and maintainable."
+          delay={500}
+          duration={1750}
+          className="text-sm leading-loose text-muted"
+        >
+          These days I work AI-first. I use{" "}
           <a href="https://claude.ai/code" className="text-accent underline underline-offset-4 hover:text-foreground transition-colors">
             Claude Code
           </a>
@@ -22,25 +31,16 @@ export function PanelAbout() {
           <a href="https://conductor.build" className="text-accent underline underline-offset-4 hover:text-foreground transition-colors">
             Conductor
           </a>
-          {" "}to parallelise multiple agents across tasks simultaneously.
+          {" "}to orchestrate a fleet of agents in parallel across different tasks. Directing that work frees me to go deeper on architecture and on finding the right solution to the problem. That means thinking through tradeoffs, shaping the system, and making sure what ships is solid and maintainable.
         </ScrambleParagraph>
 
         <ScrambleParagraph
-          text="This lets me prototype, architect, and ship production systems dramatically faster than traditional workflows — exploring design tradeoffs, eliminating boilerplate, and maintaining high velocity without sacrificing code quality."
-          delay={800}
-          duration={1750}
-          className="text-sm leading-loose text-muted"
-        >
-          This lets me prototype, architect, and ship production systems dramatically faster than traditional workflows — exploring design tradeoffs, eliminating boilerplate, and maintaining high velocity without sacrificing code quality.
-        </ScrambleParagraph>
-
-        <ScrambleParagraph
-          text="Outside of work I'm usually chilling with the family, dialling in coffee, playing tunes on the banjo, or walking the dog."
+          text="Outside work I'm usually hanging out with the family, dialling in coffee, playing the banjo, or walking the dog."
           delay={1100}
           duration={1100}
           className="text-sm leading-loose text-muted"
         >
-          Outside of work I'm usually chilling with the family, dialling in coffee, playing tunes on the banjo, or walking the dog.
+          Outside work I'm usually hanging out with the family, dialling in coffee, playing the banjo, or walking the dog.
         </ScrambleParagraph>
       </div>
     </div>
