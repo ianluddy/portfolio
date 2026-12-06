@@ -46,7 +46,7 @@ const projects: Project[] = [
     title: "Enterprise Ireland",
     url: "https://www.enterprise-ireland.com/",
     urlLabel: "enterprise-ireland.com",
-    tagline: "WordPress marketing site for Enterprise Ireland — ~150k monthly visitors",
+    tagline: "WordPress marketing site for Enterprise Ireland — 150k monthly visitors",
     description: [
       "WordPress marketing site for Enterprise Ireland, designed to promote Ireland's export strengths and connect Irish businesses with international markets.",
     ],
@@ -56,7 +56,7 @@ const projects: Project[] = [
     title: "Weir & Sons",
     url: "https://weirandsons.ie",
     urlLabel: "weirandsons.ie",
-    tagline: "eCommerce for a renowned Irish jeweller — ~60k monthly visitors",
+    tagline: "eCommerce for a renowned Irish jeweller — 60k monthly visitors",
     description: [
       "eCommerce site for weirandsons.ie, a renowned Irish jewellery retailer, combining WordPress for the frontend with Magento for the backend.",
     ],
@@ -66,7 +66,7 @@ const projects: Project[] = [
     title: "DPD",
     url: "https://dpd.ie/",
     urlLabel: "dpd.ie",
-    tagline: "Delivery management portal — ~25k monthly visitors",
+    tagline: "Delivery management portal — 25k monthly visitors",
     description: [
       "Delivery management web app integrated with DPD's portal backend — now used by thousands of people every week.",
     ],
@@ -76,7 +76,7 @@ const projects: Project[] = [
     title: "Qualio",
     url: "https://www.qualio.com/",
     urlLabel: "qualio.com",
-    tagline: "SaaS Quality Management for pharma and life sciences — ~10k users",
+    tagline: "SaaS Quality Management for pharma and life sciences — 10k users",
     description: [
       "SaaS Quality Management platform built on the Pyramid framework for organisations in regulated industries like Pharma and Life Sciences.",
     ],
@@ -86,7 +86,7 @@ const projects: Project[] = [
     title: "Health Connect",
     url: "https://healthconnect.ie",
     urlLabel: "healthconnect.ie",
-    tagline: "Healthcare access platform for minority communities in Ireland — ~2k monthly visitors",
+    tagline: "Healthcare access platform for minority communities in Ireland — 2k monthly visitors",
     description: [
       "Health Connect is a multilingual WordPress platform making healthcare services accessible to minority and vulnerable communities across Ireland, with WPML-powered support for Polish, Chinese, Russian, and Arabic, plus Google Maps integration for service locations.",
     ],

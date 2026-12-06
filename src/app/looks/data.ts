@@ -20,7 +20,7 @@ export const about = [
 
 export const experience = [
   { date: "2025 — Now", role: "Senior Web Engineer", company: "Fin (formerly Intercom)", blurb: "High-performance experiences across Intercom and its AI pivot to Fin — CMS, localisation, AEO, observability and Claude skills." },
-  { date: "2019 — 2025", role: "Senior Web Engineer", company: "Zendesk", blurb: "Led experimentation across sites with ~2M monthly visitors: 400+ A/B tests, 16 languages, EMEA & APAC leadership." },
+  { date: "2019 — 2025", role: "Senior Web Engineer", company: "Zendesk", blurb: "Led experimentation across sites with 2M monthly visitors: 400+ A/B tests, 16 languages, EMEA & APAC leadership." },
   { date: "2016 — 2019", role: "Senior Full Stack Developer", company: "Total Digital", blurb: "Lead developer on client projects from concept to production, including Enterprise Ireland and DPD." },
   { date: "2015 — 2016", role: "Senior Back End Developer", company: "Qualio", blurb: "Lead Python developer on a SaaS Quality Management platform for pharma and life sciences." },
   { date: "2011 — 2015", role: "Lead Developer", company: "Arts Alliance Media", blurb: "Led the Screenwriter team — a theatre management system running on 40,000+ cinema screens." },
