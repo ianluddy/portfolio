@@ -192,7 +192,7 @@ export function PanelProjects({ isActive }: { isActive?: boolean }) {
   return (
     <div className="px-6 pt-1 pb-10 md:px-14 md:pt-10 md:pb-14">
       {/* On mobile the tab row is the heading, so only the rule shows here */}
-      <div className="border-b-2 border-foreground md:pb-4">
+      <div className="border-foreground md:border-b-2 md:pb-4">
         <h2 className="sr-only md:not-sr-only font-black text-[clamp(56px,9vw,140px)] leading-[0.85] tracking-[-0.055em]">
           Projects
         </h2>
@@ -235,7 +235,7 @@ export function PanelProjects({ isActive }: { isActive?: boolean }) {
                 }}
               >
                 <div className="overflow-hidden">
-                  <div className="grid gap-5 pb-8 md:grid-cols-[64px_minmax(0,1.1fr)_1fr_32px] md:gap-x-6">
+                  <div className="grid gap-5 pb-4 md:pb-8 md:grid-cols-[64px_minmax(0,1.1fr)_1fr_32px] md:gap-x-6">
                     <div className="space-y-4 md:col-start-2 md:col-span-3">
                       <p className="text-sm font-medium md:hidden">{project.tagline}</p>
                       {project.description.map((p, j) => (
@@ -245,11 +245,11 @@ export function PanelProjects({ isActive }: { isActive?: boolean }) {
                       ))}
                     </div>
                     <dl className="text-sm md:col-start-2 md:col-span-3 md:max-w-[62ch]">
-                      <div className="grid grid-cols-[72px_1fr] border-t border-foreground py-2.5">
+                      <div className="grid grid-cols-[72px_1fr] border-foreground md:border-t py-2.5">
                         <dt className="label text-subtle pt-0.5">Stack</dt>
                         <dd className="text-sm font-medium">{project.stack.join(" / ")}</dd>
                       </div>
-                      <div className="grid grid-cols-[72px_1fr] border-y border-foreground py-2.5">
+                      <div className="grid grid-cols-[72px_1fr] border-t border-foreground md:border-b py-2.5">
                         <dt className="label text-subtle pt-0.5">Visit</dt>
                         <dd className="text-sm font-medium">
                           <a
