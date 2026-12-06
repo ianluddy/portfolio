@@ -204,13 +204,13 @@ export function PanelProjects({ isActive }: { isActive?: boolean }) {
           return (
             <li key={project.title} className="border-b border-foreground">
               <button
-                className={`group w-full grid grid-cols-[40px_1fr_auto] md:grid-cols-[64px_minmax(0,1.1fr)_1fr_32px] items-baseline gap-x-3 md:gap-x-6 py-4 text-left cursor-pointer transition-[padding,background-color,color] duration-200 ${
+                className={`group w-full grid grid-cols-[1fr_auto] md:grid-cols-[64px_minmax(0,1.1fr)_1fr_32px] md:items-baseline gap-x-3 md:gap-x-6 py-4 text-left cursor-pointer transition-[padding,background-color,color] duration-200 ${
                   isOpen ? "" : "hover:bg-accent hover:text-background hover:px-3"
                 }`}
                 onClick={() => setSelected(isOpen ? null : i)}
                 aria-expanded={isOpen}
               >
-                <span className={`text-sm font-black tabular-nums ${isOpen ? "text-accent" : "text-accent group-hover:text-background"}`}>
+                <span className={`hidden md:block text-sm font-black tabular-nums ${isOpen ? "text-accent" : "text-accent group-hover:text-background"}`}>
                   {String(i + 1).padStart(2, "0")}
                 </span>
                 <span className="text-[clamp(28px,3.6vw,52px)] font-black leading-[0.95] tracking-[-0.045em]">
@@ -220,10 +220,14 @@ export function PanelProjects({ isActive }: { isActive?: boolean }) {
                   {project.tagline}
                 </span>
                 <span
-                  className={`text-2xl font-medium leading-none justify-self-end transition-transform duration-300 ${isOpen ? "rotate-45 text-accent" : ""}`}
+                  className={`row-span-2 self-center md:row-span-1 md:self-auto text-2xl font-medium leading-none justify-self-end transition-transform duration-300 ${isOpen ? "rotate-45 text-accent" : ""}`}
                   aria-hidden
                 >
                   +
+                </span>
+                {/* Mobile: one-line description under the title, visible while collapsed */}
+                <span className="md:hidden col-start-1 mt-1.5 text-sm font-medium leading-snug">
+                  {project.tagline}
                 </span>
               </button>
 
@@ -237,7 +241,6 @@ export function PanelProjects({ isActive }: { isActive?: boolean }) {
                 <div className="overflow-hidden">
                   <div className="grid gap-5 pb-4 md:pb-8 md:grid-cols-[64px_minmax(0,1.1fr)_1fr_32px] md:gap-x-6">
                     <div className="space-y-4 md:col-start-2 md:col-span-3">
-                      <p className="text-sm font-medium md:hidden">{project.tagline}</p>
                       {project.description.map((p, j) => (
                         <p key={j} className="text-sm leading-[1.6] text-muted max-w-[62ch]">
                           {p}
