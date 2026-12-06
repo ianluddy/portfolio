@@ -52,7 +52,7 @@ function Home() {
       <div className="nb-sticker nb-tilt-r">
         Software
         <br />
-        Builder
+        Engineer
         <br />
         ★★★
       </div>

@@ -3,7 +3,7 @@
 export const profile = {
   first: "Ian",
   last: "Luddy",
-  title: "Software Builder",
+  title: "Software Engineer",
   tagline: "Building software at the speed of thought with AI",
   location: "Galway, Ireland",
   status: "Available for contract work",

@@ -16,14 +16,8 @@ export function PanelAbout() {
         </h2>
       </div>
 
-      <div className="grid gap-8 md:grid-cols-[5fr_7fr] md:gap-12">
-        <p className="text-[clamp(28px,3.2vw,48px)] font-extrabold leading-none tracking-[-0.035em]">
-          Full-stack engineer.
-          <br />
-          <span className="text-accent">AI-first</span> by default.
-        </p>
-
-        <div className="space-y-4 text-base leading-[1.6] max-w-[58ch]">
+      <div>
+        <div className="space-y-4 text-base md:text-lg leading-[1.6] max-w-[58ch]">
           <p>
             I&apos;m a full-stack engineer from Galway who&apos;s been coding since 2008. I build across the stack, from backend systems to the interfaces people use.
           </p>

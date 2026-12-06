@@ -12,9 +12,9 @@ const interTight = Inter_Tight({
 });
 
 export const metadata: Metadata = {
-  title: "Ian Luddy — Software Builder",
+  title: "Ian Luddy — Software Engineer",
   description:
-    "Ian Luddy, Software Builder based in Galway. Shipping AI-first with Claude Code, Claude Design and Conductor.",
+    "Ian Luddy, Software Engineer based in Galway. Shipping AI-first with Claude Code, Claude Design and Conductor.",
   authors: [{ name: "Ian Luddy" }],
   icons: {
     icon: [
@@ -29,8 +29,8 @@ export const metadata: Metadata = {
     canonical: "https://ianluddy.com",
   },
   openGraph: {
-    title: "Ian Luddy — Software Builder",
-    description: "Ian Luddy, Software Builder based in Galway. Shipping AI-first with Claude Code, Claude Design and Conductor.",
+    title: "Ian Luddy — Software Engineer",
+    description: "Ian Luddy, Software Engineer based in Galway. Shipping AI-first with Claude Code, Claude Design and Conductor.",
     url: "https://ianluddy.com",
     siteName: "Ian Luddy",
     locale: "en_IE",

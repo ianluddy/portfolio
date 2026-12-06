@@ -27,7 +27,7 @@ export function About() {
           <div className="space-y-4 text-base font-base leading-relaxed">
             <p>Hi there!</p>
             <p>
-              I&apos;m a full-stack software builder from Galway with a passion for
+              I&apos;m a full-stack software engineer from Galway with a passion for
               coding that started in 2008. I build software the way modern
               engineers should: AI-first. Using <a href="https://claude.ai/code" className="underline font-heading hover:text-main">Claude Code</a> as my primary
               engineering partner, I prototype, architect, and ship production

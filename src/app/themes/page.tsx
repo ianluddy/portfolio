@@ -51,7 +51,7 @@ export default function ThemesPage() {
                   Ian Luddy
                 </div>
                 <div style={{ color: t.accent, fontSize: 12, letterSpacing: "0.1em", textTransform: "uppercase" }}>
-                  Software Builder
+                  Software Engineer
                 </div>
               </div>
               <div style={{ color: t.muted, fontSize: 13, lineHeight: 1.7 }}>

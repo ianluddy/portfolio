@@ -8,7 +8,7 @@ export function PanelHome() {
   return (
     <div className="min-h-[calc(100svh-340px)] md:min-h-full flex flex-col px-6 pt-6 pb-10 md:px-14 md:pt-10 md:pb-14">
       <div className="label flex justify-between gap-4 border-b-2 border-foreground pb-2.5">
-        <span>Software Builder</span>
+        <span>Software Engineer</span>
         <span className="hidden sm:inline">Since 2008</span>
         <span>Galway, Ireland</span>
       </div>
