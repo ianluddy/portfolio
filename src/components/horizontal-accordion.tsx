@@ -139,7 +139,7 @@ export function HorizontalAccordion() {
           return (
             <div key={id} className="border-b-2 border-foreground last:border-b-0">
               <button
-                className="w-full flex items-baseline gap-4 px-6 py-4 text-left cursor-pointer active:bg-foreground active:text-background"
+                className="w-full flex items-center gap-4 px-6 py-4 text-left cursor-pointer active:bg-foreground active:text-background"
                 onClick={() => openPanel(i)}
               >
                 <span
@@ -148,7 +148,7 @@ export function HorizontalAccordion() {
                 >
                   {id}
                 </span>
-                <span className="label text-[13px] flex-1">
+                <span className="label text-[13px] leading-none flex-1">
                   {label}
                 </span>
                 {!isActive && (

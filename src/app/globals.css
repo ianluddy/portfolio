@@ -1,5 +1,7 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 /* ── Colour tokens — Swiss / International Typographic Style ── */
 :root {
   --background: #f1efe9; /* paper */
@@ -8,6 +10,15 @@
   --subtle:     #7d7a73;
   --border:     #0d0d0d;
   --accent:     #e2231a; /* signal red */
+}
+
+.dark {
+  --background: #0d0d0d; /* ink */
+  --foreground: #f1efe9; /* paper */
+  --muted:      #d9d6cf;
+  --subtle:     #8f8c85;
+  --border:     #f1efe9;
+  --accent:     #ff3b2f; /* brighter red to hold contrast on black */
 }
 
 @theme inline {

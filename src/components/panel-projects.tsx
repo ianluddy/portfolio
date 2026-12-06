@@ -123,7 +123,7 @@ const projects: Project[] = [
     stack: ["Python", "Pyramid", "PostgreSQL", "Gunicorn", "Nginx", "CircleCI", "AWS", "Docker"],
   },
   {
-    title: "DPD — Manage Delivery",
+    title: "DPD",
     url: "https://dpd.ie/",
     urlLabel: "dpd.ie",
     tagline: "Delivery management portal used by thousands weekly",

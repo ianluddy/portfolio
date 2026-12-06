@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Inter_Tight } from "next/font/google";
 import "./globals.css";
+import { ThemeProvider } from "next-themes";
+import { ThemeToggle } from "@/components/theme-toggle";
 
 const interTight = Inter_Tight({
   subsets: ["latin"],
@@ -45,9 +47,13 @@ export default function RootLayout({
     <html
       lang="en"
       className={interTight.variable}
+      suppressHydrationWarning
     >
       <body>
-        {children}
+        <ThemeProvider attribute="class" defaultTheme="light" enableSystem={false} disableTransitionOnChange>
+          {children}
+          <ThemeToggle />
+        </ThemeProvider>
       </body>
     </html>
   );
