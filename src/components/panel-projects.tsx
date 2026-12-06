@@ -202,7 +202,7 @@ export function PanelProjects({ isActive }: { isActive?: boolean }) {
         {projects.map((project, i) => {
           const isOpen = selected === i;
           return (
-            <li key={project.title} className="border-b border-foreground">
+            <li key={project.title} className="border-foreground md:border-b">
               <button
                 className={`group w-full grid grid-cols-[1fr_auto] md:grid-cols-[64px_minmax(0,1.1fr)_1fr_32px] md:items-baseline gap-x-3 md:gap-x-6 py-4 text-left cursor-pointer transition-[padding,background-color,color] duration-200 ${
                   isOpen ? "" : "hover:bg-accent hover:text-background hover:px-3"
@@ -252,7 +252,7 @@ export function PanelProjects({ isActive }: { isActive?: boolean }) {
                         <dt className="label text-subtle pt-0.5">Stack</dt>
                         <dd className="text-sm font-medium">{project.stack.join(" / ")}</dd>
                       </div>
-                      <div className="grid grid-cols-[72px_1fr] border-t border-foreground md:border-b py-2.5">
+                      <div className="grid grid-cols-[72px_1fr] border-foreground md:border-y py-2.5">
                         <dt className="label text-subtle pt-0.5">Visit</dt>
                         <dd className="text-sm font-medium">
                           <a
