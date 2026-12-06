@@ -63,16 +63,6 @@ const projects: Project[] = [
     stack: ["PHP", "WordPress", "WPEngine", "Magento"],
   },
   {
-    title: "Qualio",
-    url: "https://www.qualio.com/",
-    urlLabel: "qualio.com",
-    tagline: "SaaS Quality Management for pharma and life sciences — ~50k monthly visitors",
-    description: [
-      "SaaS Quality Management platform built on the Pyramid framework for organisations in regulated industries like Pharma and Life Sciences.",
-    ],
-    stack: ["Python", "Pyramid", "PostgreSQL", "Gunicorn", "Nginx", "CircleCI", "AWS", "Docker"],
-  },
-  {
     title: "DPD",
     url: "https://dpd.ie/",
     urlLabel: "dpd.ie",
@@ -81,6 +71,16 @@ const projects: Project[] = [
       "Delivery management web app integrated with DPD's portal backend — now used by thousands of people every week.",
     ],
     stack: [".NET", "Microsoft IIS", "SQL Server", "Postman"],
+  },
+  {
+    title: "Qualio",
+    url: "https://www.qualio.com/",
+    urlLabel: "qualio.com",
+    tagline: "SaaS Quality Management for pharma and life sciences — ~10k users",
+    description: [
+      "SaaS Quality Management platform built on the Pyramid framework for organisations in regulated industries like Pharma and Life Sciences.",
+    ],
+    stack: ["Python", "Pyramid", "PostgreSQL", "Gunicorn", "Nginx", "CircleCI", "AWS", "Docker"],
   },
   {
     title: "Health Connect",
