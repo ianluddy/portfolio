@@ -77,8 +77,8 @@ const timeline = [
 export function PanelExperience() {
   return (
     <div className="px-6 pt-1 pb-10 md:px-14 md:pt-10 md:pb-14">
-      {/* On mobile the tab row is the heading, so only the rule shows here */}
-      <div className="border-b-2 border-foreground md:pb-4">
+      {/* On mobile the tab row is the heading, so this is desktop-only */}
+      <div className="border-foreground md:border-b-2 md:pb-4">
         <h2 className="sr-only md:not-sr-only font-black text-[clamp(56px,9vw,140px)] leading-[0.85] tracking-[-0.055em]">
           Experience
         </h2>

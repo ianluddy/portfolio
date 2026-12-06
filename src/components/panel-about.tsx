@@ -9,8 +9,8 @@ const toolLink = "underline decoration-2 underline-offset-4 decoration-accent ho
 export function PanelAbout() {
   return (
     <div className="min-h-[calc(100svh-340px)] md:min-h-full px-6 pt-1 pb-10 md:px-14 md:pt-10 md:pb-14">
-      {/* On mobile the tab row is the heading, so only the rule shows here */}
-      <div className="border-b-2 border-foreground md:pb-4 mb-8">
+      {/* On mobile the tab row is the heading, so this is desktop-only */}
+      <div className="border-foreground md:border-b-2 md:pb-4 md:mb-8">
         <h2 className="sr-only md:not-sr-only font-black text-[clamp(56px,9vw,140px)] leading-[0.85] tracking-[-0.055em]">
           About
         </h2>
