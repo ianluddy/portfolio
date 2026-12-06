@@ -39,19 +39,6 @@ export function PanelAbout() {
           <p>
             Outside work I&apos;m usually hanging out with the family, dialling in coffee, playing the banjo, or walking the dog.
           </p>
-
-          <dl className="pt-4">
-            {[
-              ["Based", "Galway, Ireland"],
-              ["Coding since", "2008"],
-              ["Toolkit", tools.map((t) => t.name).join(" / ")],
-            ].map(([k, v]) => (
-              <div key={k} className="grid grid-cols-[120px_1fr] border-t border-foreground py-2.5 last:border-b">
-                <dt className="label text-subtle pt-0.5">{k}</dt>
-                <dd className="text-sm font-medium">{v}</dd>
-              </div>
-            ))}
-          </dl>
         </div>
       </div>
     </div>
