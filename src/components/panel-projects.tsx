@@ -236,7 +236,7 @@ export function PanelProjects({ isActive }: { isActive?: boolean }) {
               >
                 <div className="overflow-hidden">
                   <div className="grid gap-5 pb-8 md:grid-cols-[64px_minmax(0,1.1fr)_1fr_32px] md:gap-x-6">
-                    <div className="space-y-4 md:col-start-2">
+                    <div className="space-y-4 md:col-start-2 md:col-span-3">
                       <p className="text-sm font-medium md:hidden">{project.tagline}</p>
                       {project.description.map((p, j) => (
                         <p key={j} className="text-sm leading-[1.6] text-muted max-w-[62ch]">
@@ -244,7 +244,7 @@ export function PanelProjects({ isActive }: { isActive?: boolean }) {
                         </p>
                       ))}
                     </div>
-                    <dl className="self-start md:col-start-3 md:col-span-2">
+                    <dl className="text-sm md:col-start-2 md:col-span-3 md:max-w-[62ch]">
                       <div className="grid grid-cols-[72px_1fr] border-t border-foreground py-2.5">
                         <dt className="label text-subtle pt-0.5">Stack</dt>
                         <dd className="text-sm font-medium">{project.stack.join(" / ")}</dd>
