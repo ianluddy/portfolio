@@ -177,16 +177,12 @@ const projects: Project[] = [
 export function PanelProjects({ isActive }: { isActive?: boolean }) {
   const [selected, setSelected] = useState<number | null>(null);
 
+  // Collapse any open project once the panel has closed.
   useEffect(() => {
-    if (isActive) {
-      // Open the first project once the panel has finished expanding.
-      const timer = setTimeout(() => setSelected(0), 400);
-      return () => clearTimeout(timer);
-    } else {
-      const isMobile = window.matchMedia("(max-width: 767px)").matches;
-      const timer = setTimeout(() => setSelected(null), isMobile ? 270 : 390);
-      return () => clearTimeout(timer);
-    }
+    if (isActive) return;
+    const isMobile = window.matchMedia("(max-width: 767px)").matches;
+    const timer = setTimeout(() => setSelected(null), isMobile ? 270 : 390);
+    return () => clearTimeout(timer);
   }, [isActive]);
 
   return (
