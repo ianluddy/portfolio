@@ -41,7 +41,7 @@ export function PanelHome() {
                   {...(href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
                   className="hover:text-accent transition-colors"
                 >
-                  {text} <span aria-hidden>↗</span>
+                  {text} <span aria-hidden>↗&#xFE0E;</span>
                 </a>
               </dd>
             </div>

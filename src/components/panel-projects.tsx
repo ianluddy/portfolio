@@ -235,7 +235,7 @@ export function PanelProjects({ isActive }: { isActive?: boolean }) {
                 }}
               >
                 <div className="overflow-hidden">
-                  <div className="grid gap-5 pb-8 pl-[52px] md:pl-0 md:grid-cols-[64px_minmax(0,1.1fr)_1fr_32px] md:gap-x-6">
+                  <div className="grid gap-5 pb-8 md:grid-cols-[64px_minmax(0,1.1fr)_1fr_32px] md:gap-x-6">
                     <div className="space-y-4 md:col-start-2">
                       <p className="text-sm font-medium md:hidden">{project.tagline}</p>
                       {project.description.map((p, j) => (
@@ -258,7 +258,7 @@ export function PanelProjects({ isActive }: { isActive?: boolean }) {
                             rel="noopener noreferrer"
                             className="hover:text-accent transition-colors"
                           >
-                            {project.urlLabel} <span aria-hidden>↗</span>
+                            {project.urlLabel} <span aria-hidden>↗&#xFE0E;</span>
                           </a>
                         </dd>
                       </div>
