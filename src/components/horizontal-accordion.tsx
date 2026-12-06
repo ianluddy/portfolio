@@ -21,6 +21,15 @@ const panels = [
 
 export function HorizontalAccordion() {
   const [activeIndex, setActiveIndex] = useState(0);
+  // Bumped each time a panel opens; used as a key so the panel remounts and
+  // its entrance animations (rules, rows, counters) replay.
+  const [openCounts, setOpenCounts] = useState<number[]>(() => panels.map(() => 0));
+
+  function activate(i: number) {
+    if (i === activeIndex) return;
+    setActiveIndex(i);
+    setOpenCounts((prev) => prev.map((n, j) => (j === i ? n + 1 : n)));
+  }
   const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
   const [visitedPanels, setVisitedPanels] = useState<Set<number>>(new Set([0]));
   const panelScrollRefs = useRef<(HTMLDivElement | null)[]>([]);
@@ -45,7 +54,7 @@ export function HorizontalAccordion() {
   }, [activeIndex]);
 
   function openPanel(i: number) {
-    setActiveIndex(i);
+    activate(i);
     markVisited(i);
     // Wait one frame so React commits the DOM update and scroll anchoring
     // has run, then hard-reset to the top before the animation plays.
@@ -76,7 +85,7 @@ export function HorizontalAccordion() {
                   ? "var(--foreground)"
                   : "transparent",
               }}
-              onClick={() => { if (!isActive) { setActiveIndex(i); markVisited(i); } }}
+              onClick={() => { if (!isActive) { activate(i); markVisited(i); } }}
               onMouseEnter={() => !isActive && setHoveredIndex(i)}
               onMouseLeave={() => setHoveredIndex(null)}
             >
@@ -123,8 +132,8 @@ export function HorizontalAccordion() {
               >
                 {visitedPanels.has(i) && (
                   label === "Projects"
-                    ? <PanelProjects isActive={isActive} />
-                    : <Content />
+                    ? <PanelProjects key={openCounts[i]} isActive={isActive} />
+                    : <Content key={openCounts[i]} />
                 )}
               </div>
             </div>
@@ -174,8 +183,8 @@ export function HorizontalAccordion() {
                 <div className="overflow-hidden">
                   {visitedPanels.has(i) && (
                     label === "Projects"
-                      ? <PanelProjects isActive={isActive} />
-                      : <Content />
+                      ? <PanelProjects key={openCounts[i]} isActive={isActive} />
+                      : <Content key={openCounts[i]} />
                   )}
                 </div>
               </div>

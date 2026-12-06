@@ -1,6 +1,26 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import { CountUpText } from "./count-up-text";
+import { ProjectPreview } from "./project-preview";
+
+// Screenshot shown beside the cursor when a project row is hovered (desktop).
+const previews: Record<string, string> = {
+  Zendesk: "/image/zen-xs.webp",
+  "Enterprise Ireland": "/image/adv-xs.webp",
+  "Weir & Sons": "/image/weir-xs.webp",
+  Qualio: "/image/qual-xs.webp",
+  DPD: "/image/dpd-xs.webp",
+  "Health Connect": "/image/hc-xs.webp",
+  Screenwriter: "/image/tms-xs.webp",
+  Cuplift: "/image/cuplift-xs.webp",
+  "Dylan Luddy": "/image/dylan-xs.webp",
+  "Ian & Claire": "/image/wed-xs.webp",
+  "Baked Goodes": "/image/baked-xs.webp",
+  "Health Services Staffs Credit Union": "/image/hss-xs.webp",
+  "Member First Credit Union": "/image/mfcu-xs.webp",
+  Sparebace: "/image/bare-xs.webp",
+};
 
 interface Project {
   title: string;
@@ -176,6 +196,9 @@ const projects: Project[] = [
 
 export function PanelProjects({ isActive }: { isActive?: boolean }) {
   const [selected, setSelected] = useState<number | null>(null);
+  const [hovered, setHovered] = useState<number | null>(null);
+  const previewIndex = isActive && hovered !== null && hovered !== selected ? hovered : null;
+  const previewSrc = previewIndex !== null ? previews[projects[previewIndex].title] ?? null : null;
 
   // Collapse any open project once the panel has closed.
   useEffect(() => {
@@ -188,7 +211,7 @@ export function PanelProjects({ isActive }: { isActive?: boolean }) {
   return (
     <div className="px-6 pt-1 pb-10 md:px-14 md:pt-10 md:pb-14">
       {/* On mobile the tab row is the heading, so this is desktop-only */}
-      <div className="border-foreground md:border-b-2 md:pb-4">
+      <div className="rule rule-b rule-md [--rule:2px] [--d:200ms] md:pb-4">
         <h2 className="sr-only md:not-sr-only font-black text-[clamp(56px,9vw,140px)] leading-[0.85] tracking-[-0.055em]">
           Projects
         </h2>
@@ -198,7 +221,13 @@ export function PanelProjects({ isActive }: { isActive?: boolean }) {
         {projects.map((project, i) => {
           const isOpen = selected === i;
           return (
-            <li key={project.title} className="border-foreground md:border-b">
+            <li
+              key={project.title}
+              className="rise rule rule-b rule-md"
+              style={{ "--d": `${300 + i * 55}ms` } as React.CSSProperties}
+              onMouseEnter={() => setHovered(i)}
+              onMouseLeave={() => setHovered((h) => (h === i ? null : h))}
+            >
               <button
                 className={`group w-full grid grid-cols-[1fr_auto] md:grid-cols-[64px_minmax(0,1.1fr)_1fr_32px] md:items-baseline gap-x-3 md:gap-x-6 py-4 text-left cursor-pointer transition-[padding,background-color,color] duration-200 ${
                   isOpen ? "" : "hover:bg-accent hover:text-background hover:px-3"
@@ -212,9 +241,7 @@ export function PanelProjects({ isActive }: { isActive?: boolean }) {
                 <span className="text-[clamp(28px,3.6vw,52px)] font-black leading-[0.95] tracking-[-0.045em]">
                   {project.title}
                 </span>
-                <span className="hidden md:block text-sm font-medium">
-                  {project.tagline}
-                </span>
+                <CountUpText text={project.tagline} className="hidden md:block text-sm font-medium" />
                 <span
                   className={`row-span-2 self-center md:row-span-1 md:self-auto text-2xl font-medium leading-none justify-self-end transition-transform duration-300 ${isOpen ? "rotate-45 text-accent" : ""}`}
                   aria-hidden
@@ -222,9 +249,7 @@ export function PanelProjects({ isActive }: { isActive?: boolean }) {
                   +
                 </span>
                 {/* Mobile: one-line description under the title, visible while collapsed */}
-                <span className="md:hidden col-start-1 mt-1.5 text-sm font-medium leading-snug">
-                  {project.tagline}
-                </span>
+                <CountUpText text={project.tagline} className="md:hidden col-start-1 mt-1.5 text-sm font-medium leading-snug" />
               </button>
 
               <div
@@ -269,6 +294,11 @@ export function PanelProjects({ isActive }: { isActive?: boolean }) {
           );
         })}
       </ol>
+
+      <ProjectPreview
+        src={previewSrc}
+        alt={previewIndex !== null ? `${projects[previewIndex].title} screenshot` : ""}
+      />
     </div>
   );
 }

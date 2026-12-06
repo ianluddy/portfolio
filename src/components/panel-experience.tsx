@@ -78,7 +78,7 @@ export function PanelExperience() {
   return (
     <div className="px-6 pt-1 pb-10 md:px-14 md:pt-10 md:pb-14">
       {/* On mobile the tab row is the heading, so this is desktop-only */}
-      <div className="border-foreground md:border-b-2 md:pb-4">
+      <div className="rule rule-b rule-md [--rule:2px] [--d:200ms] md:pb-4">
         <h2 className="sr-only md:not-sr-only font-black text-[clamp(56px,9vw,140px)] leading-[0.85] tracking-[-0.055em]">
           Experience
         </h2>
@@ -88,7 +88,8 @@ export function PanelExperience() {
         {timeline.map((item, i) => (
           <li
             key={i}
-            className="grid gap-1 border-b border-foreground py-5 md:grid-cols-[150px_240px_1fr] md:gap-x-8 md:gap-y-1.5"
+            className="rise rule rule-b grid gap-1 py-5 md:grid-cols-[150px_240px_1fr] md:gap-x-8 md:gap-y-1.5"
+            style={{ "--d": `${300 + i * 70}ms` } as React.CSSProperties}
           >
             <span className="label text-subtle tabular-nums md:row-span-2 md:pt-2">
               {item.date} — {item.endDate}

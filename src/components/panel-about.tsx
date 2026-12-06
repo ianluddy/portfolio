@@ -10,7 +10,7 @@ export function PanelAbout() {
   return (
     <div className="min-h-[calc(100svh-340px)] md:min-h-full px-6 pt-1 pb-10 md:px-14 md:pt-10 md:pb-14">
       {/* On mobile the tab row is the heading, so this is desktop-only */}
-      <div className="border-foreground md:border-b-2 md:pb-4 md:mb-8">
+      <div className="rule rule-b rule-md [--rule:2px] [--d:200ms] md:pb-4 md:mb-8">
         <h2 className="sr-only md:not-sr-only font-black text-[clamp(56px,9vw,140px)] leading-[0.85] tracking-[-0.055em]">
           About
         </h2>
@@ -18,10 +18,10 @@ export function PanelAbout() {
 
       <div>
         <div className="space-y-4 text-base md:text-lg leading-[1.6] max-w-[58ch]">
-          <p>
+          <p className="rise [--d:350ms]">
             I&apos;m a full-stack engineer from Galway who&apos;s been coding since 2008. I build across the stack, from backend systems to the interfaces people use.
           </p>
-          <p>
+          <p className="rise [--d:430ms]">
             These days I work AI-first. I use{" "}
             <a href={tools[0].href} className={toolLink}>{tools[0].name}</a>
             {" "}for engineering,{" "}
@@ -30,7 +30,7 @@ export function PanelAbout() {
             <a href={tools[2].href} className={toolLink}>{tools[2].name}</a>
             {" "}to orchestrate a fleet of agents in parallel across different tasks. Directing that work frees me to go deeper on architecture and on finding the right solution to the problem. That means thinking through tradeoffs, shaping the system, and making sure what ships is solid and maintainable.
           </p>
-          <p>
+          <p className="rise [--d:510ms]">
             Outside work I&apos;m usually hanging out with the family, dialling in coffee, playing the banjo, or walking the dog.
           </p>
         </div>

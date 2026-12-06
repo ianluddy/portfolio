@@ -69,3 +69,76 @@
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
+
+/* ── Motion ─────────────────────────────────────────────────────────────── */
+
+/* Name reveal: each line slides up from behind a mask. Padding + negative
+   margin leave room for descenders (the "y") inside the clipped box. */
+.reveal-line {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.14em;
+  margin-bottom: -0.14em;
+}
+.reveal-line > span {
+  display: block;
+  animation: reveal-up 0.95s cubic-bezier(0.2, 0.8, 0.2, 1) var(--d, 0ms) both;
+}
+@keyframes reveal-up {
+  from { transform: translateY(160%); }
+  to   { transform: translateY(0); }
+}
+
+/* The red full stop drops in last */
+.dot-drop {
+  display: inline-block;
+  animation: dot-drop 0.7s cubic-bezier(0.3, 1.6, 0.5, 1) var(--d, 0ms) both;
+}
+@keyframes dot-drop {
+  from { transform: translateY(-0.9em) scale(0.4); opacity: 0; }
+  to   { transform: none; opacity: 1; }
+}
+
+/* Rules that draw themselves left-to-right. Use with rule-t / rule-b and
+   optionally [--rule:2px] for thickness, [--d:Xms] for delay. rule-md only
+   draws from the md breakpoint up. */
+.rule { position: relative; }
+.rule::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: var(--rule, 1px);
+  background: var(--foreground);
+  transform-origin: left;
+  pointer-events: none;
+  animation: draw-x 0.8s cubic-bezier(0.65, 0, 0.35, 1) var(--d, 0ms) both;
+}
+.rule-t::after { top: 0; }
+.rule-b::after { bottom: 0; }
+.rule-md::after { display: none; }
+@media (min-width: 768px) {
+  .rule-md::after { display: block; }
+}
+@keyframes draw-x {
+  from { transform: scaleX(0); }
+  to   { transform: scaleX(1); }
+}
+
+/* Rows rise in one after another */
+.rise {
+  animation: rise 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) var(--d, 0ms) both;
+}
+@keyframes rise {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-line > span,
+  .dot-drop,
+  .rule::after,
+  .rise {
+    animation: none;
+  }
+}
