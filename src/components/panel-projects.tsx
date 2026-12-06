@@ -26,7 +26,7 @@ const projects: Project[] = [
     title: "Fin",
     url: "https://fin.ai",
     urlLabel: "fin.ai",
-    tagline: "Marketing site for Intercom's AI agent product",
+    tagline: "Marketing site for Intercom's AI agent — 200k monthly visitors",
     description: [
       "Next.js marketing site for Intercom's AI agent product, attracting 200k monthly visitors — high-velocity feature shipping with Claude Code and Conductor, experimentation with Eppo, Sanity for flexible content management, localisation for global markets through Lokalise and Lilt, and answer engine optimisation (AEO) so Fin is surfaced and cited by AI search tools like ChatGPT, Perplexity and Google AI Overviews. Hosted and deployed on Vercel, with full observability via Datadog and Sentry.",
     ],
@@ -36,7 +36,7 @@ const projects: Project[] = [
     title: "Intercom",
     url: "https://www.intercom.com",
     urlLabel: "intercom.com",
-    tagline: "Marketing site for the leading customer service platform",
+    tagline: "Marketing site for the leading customer service platform — 600k monthly visitors",
     description: [
       "Next.js marketing site for Intercom's customer service platform, attracting 600k monthly visitors — high-velocity feature shipping with Claude Code and Conductor, experimentation with Eppo, content management through Contentful, hosted and deployed on Vercel, with full observability via Datadog and Sentry.",
     ],
@@ -46,7 +46,7 @@ const projects: Project[] = [
     title: "Zendesk",
     url: "https://www.zendesk.com",
     urlLabel: "zendesk.com",
-    tagline: "Marketing site for Zendesk's customer service and CRM platform",
+    tagline: "Marketing site for Zendesk — 2M monthly visitors across 16 languages",
     description: [
       "Next.js marketing site for Zendesk's customer service and CRM platform, attracting 2 million monthly visitors across 16 localised languages — running on AWS, experimentation and personalisation via Optimizely, analytics via Hotjar, with full observability via Datadog and Sentry.",
     ],
