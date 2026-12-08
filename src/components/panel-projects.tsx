@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { CountUpText } from "./count-up-text";
+import { MetricText } from "./metric-text";
 import { ProjectPreview } from "./project-preview";
 
 // Screenshot shown beside the cursor when a project row is hovered (desktop).
@@ -194,6 +194,11 @@ const projects: Project[] = [
   },
 ];
 
+// Red metrics, switching to the background colour on hover so they stay
+// legible against the red row highlight.
+const metricClass = (isOpen: boolean) =>
+  isOpen ? "text-accent" : "text-accent group-hover:text-background transition-colors";
+
 export function PanelProjects({ isActive }: { isActive?: boolean }) {
   const [selected, setSelected] = useState<number | null>(null);
   const [hovered, setHovered] = useState<number | null>(null);
@@ -241,7 +246,7 @@ export function PanelProjects({ isActive }: { isActive?: boolean }) {
                 <span className="text-[clamp(28px,3.6vw,52px)] font-black leading-[0.95] tracking-[-0.045em]">
                   {project.title}
                 </span>
-                <CountUpText text={project.tagline} className="hidden md:block text-sm font-medium" />
+                <MetricText text={project.tagline} className="hidden md:block text-sm font-medium" metricClassName={metricClass(isOpen)} />
                 <span
                   className={`row-span-2 self-center md:row-span-1 md:self-auto text-2xl font-medium leading-none justify-self-end transition-transform duration-300 ${isOpen ? "rotate-45 text-accent" : ""}`}
                   aria-hidden
@@ -249,7 +254,7 @@ export function PanelProjects({ isActive }: { isActive?: boolean }) {
                   +
                 </span>
                 {/* Mobile: one-line description under the title, visible while collapsed */}
-                <CountUpText text={project.tagline} className="md:hidden col-start-1 mt-1.5 text-sm font-medium leading-snug" />
+                <MetricText text={project.tagline} className="md:hidden col-start-1 mt-1.5 text-sm font-medium leading-snug" metricClassName={metricClass(isOpen)} />
               </button>
 
               <div
