@@ -45,7 +45,7 @@ const timeline = [
     role: "Lead Developer",
     company: "Arts Alliance Media",
     url: "http://www.artsalliancemedia.com/",
-    description: "Led the Screenwriter team for three years — a Python Theatre Management System running on 40,000+ cinema screens globally, integrating with projection systems, POS, IP cameras, and onsite hardware. Responsible for hiring, training, worldwide deployments, and customer support.",
+    description: "Led the Screenwriter team for three years — a Python Theatre Management System running on 45,000+ cinema screens globally, integrating with projection systems, POS, IP cameras, and onsite hardware. Responsible for hiring, training, worldwide deployments, and customer support.",
   },
   {
     date: "Aug 2011",
