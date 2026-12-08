@@ -1,25 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { ProjectPreview } from "./project-preview";
 
-// Screenshot shown beside the cursor when a project row is hovered (desktop).
-const previews: Record<string, string> = {
-  Zendesk: "/image/zen-xs.webp",
-  "Enterprise Ireland": "/image/adv-xs.webp",
-  "Weir & Sons": "/image/weir-xs.webp",
-  Qualio: "/image/qual-xs.webp",
-  DPD: "/image/dpd-xs.webp",
-  "Health Connect": "/image/hc-xs.webp",
-  Screenwriter: "/image/tms-xs.webp",
-  Cuplift: "/image/cuplift-xs.webp",
-  "Dylan Luddy": "/image/dylan-xs.webp",
-  "Ian & Claire": "/image/wed-xs.webp",
-  "Baked Goodes": "/image/baked-xs.webp",
-  "Health Services Staffs Credit Union": "/image/hss-xs.webp",
-  "Member First Credit Union": "/image/mfcu-xs.webp",
-  Sparebace: "/image/bare-xs.webp",
-};
 
 interface Project {
   title: string;
@@ -204,16 +186,8 @@ const projects: Project[] = [
   },
 ];
 
-// Red metrics, switching to the background colour on hover so they stay
-// legible against the red row highlight.
-const metricClass = (isOpen: boolean) =>
-  isOpen ? "text-accent" : "text-accent group-hover:text-background transition-colors";
-
 export function PanelProjects({ isActive }: { isActive?: boolean }) {
   const [selected, setSelected] = useState<number | null>(null);
-  const [hovered, setHovered] = useState<number | null>(null);
-  const previewIndex = isActive && hovered !== null && hovered !== selected ? hovered : null;
-  const previewSrc = previewIndex !== null ? previews[projects[previewIndex].title] ?? null : null;
 
   // Collapse any open project once the panel has closed.
   useEffect(() => {
@@ -240,17 +214,13 @@ export function PanelProjects({ isActive }: { isActive?: boolean }) {
               key={project.title}
               className="rise rule rule-b rule-md"
               style={{ "--d": `${300 + i * 55}ms` } as React.CSSProperties}
-              onMouseEnter={() => setHovered(i)}
-              onMouseLeave={() => setHovered((h) => (h === i ? null : h))}
             >
               <button
-                className={`group w-full grid grid-cols-[1fr_auto] md:grid-cols-[64px_minmax(0,1.1fr)_1fr_32px] md:items-baseline gap-x-3 md:gap-x-6 py-4 text-left cursor-pointer transition-[padding,background-color,color] duration-200 ${
-                  isOpen ? "" : "hover:bg-accent hover:text-background hover:px-3"
-                }`}
+                className="w-full grid grid-cols-[1fr_auto] md:grid-cols-[64px_minmax(0,1.1fr)_1fr_32px] md:items-baseline gap-x-3 md:gap-x-6 py-4 text-left cursor-pointer"
                 onClick={() => setSelected(isOpen ? null : i)}
                 aria-expanded={isOpen}
               >
-                <span className={`hidden md:block text-sm font-black tabular-nums ${isOpen ? "text-accent" : "text-accent group-hover:text-background"}`}>
+                <span className="hidden md:block text-sm font-black tabular-nums text-accent">
                   {String(i + 1).padStart(2, "0")}
                 </span>
                 <span className="text-[clamp(28px,3.6vw,52px)] font-black leading-[0.95] tracking-[-0.045em]">
@@ -259,7 +229,7 @@ export function PanelProjects({ isActive }: { isActive?: boolean }) {
                 <span className="hidden md:block text-sm font-medium">
                   {project.tagline}
                   {project.metric && (
-                    <span className={`block ${metricClass(isOpen)}`}>{project.metric}</span>
+                    <span className="block text-accent">{project.metric}</span>
                   )}
                 </span>
                 <span
@@ -272,7 +242,7 @@ export function PanelProjects({ isActive }: { isActive?: boolean }) {
                 <span className="md:hidden col-start-1 mt-1.5 text-sm font-medium leading-snug">
                   {project.tagline}
                   {project.metric && (
-                    <span className={`block ${metricClass(isOpen)}`}>{project.metric}</span>
+                    <span className="block text-accent">{project.metric}</span>
                   )}
                 </span>
               </button>
@@ -320,10 +290,6 @@ export function PanelProjects({ isActive }: { isActive?: boolean }) {
         })}
       </ol>
 
-      <ProjectPreview
-        src={previewSrc}
-        alt={previewIndex !== null ? `${projects[previewIndex].title} screenshot` : ""}
-      />
     </div>
   );
 }
