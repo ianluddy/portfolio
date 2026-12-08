@@ -125,8 +125,8 @@ const projects: Project[] = [
     title: "Screenwriter",
     url: "https://www.artsalliancemedia.com/",
     urlLabel: "artsalliancemedia.com",
-    tagline: "Theatre Management System",
-    metric: "40,000+ cinema screens",
+    tagline: "Cinema Theatre Management System",
+    metric: "Powering 45,000+ cinema screens globally",
     description: [
       "Arts Alliance Media's flagship product — a Theatre Management System running on over 40,000 digital screens globally. I led the team for three years on this Python application with a browser-based front end, integrating with all major projection and audio systems, POS systems, IP cameras, and other cinema hardware.",
     ],
