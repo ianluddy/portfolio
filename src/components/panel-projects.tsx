@@ -1,7 +1,6 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { MetricText } from "./metric-text";
 import { ProjectPreview } from "./project-preview";
 
 // Screenshot shown beside the cursor when a project row is hovered (desktop).
@@ -260,7 +259,7 @@ export function PanelProjects({ isActive }: { isActive?: boolean }) {
                 <span className="hidden md:block text-sm font-medium">
                   {project.tagline}
                   {project.metric && (
-                    <MetricText text={project.metric} className="block" metricClassName={metricClass(isOpen)} />
+                    <span className={`block ${metricClass(isOpen)}`}>{project.metric}</span>
                   )}
                 </span>
                 <span
@@ -273,7 +272,7 @@ export function PanelProjects({ isActive }: { isActive?: boolean }) {
                 <span className="md:hidden col-start-1 mt-1.5 text-sm font-medium leading-snug">
                   {project.tagline}
                   {project.metric && (
-                    <MetricText text={project.metric} className="block" metricClassName={metricClass(isOpen)} />
+                    <span className={`block ${metricClass(isOpen)}`}>{project.metric}</span>
                   )}
                 </span>
               </button>
