@@ -30,9 +30,6 @@ export function PanelAbout() {
             <a href={tools[2].href} className={toolLink}>{tools[2].name}</a>
             {" "}to orchestrate a fleet of agents in parallel across different tasks. Directing that work frees me to go deeper on architecture and on finding the right solution to the problem. That means thinking through tradeoffs, shaping the system, and making sure what ships is solid and maintainable.
           </p>
-          <p className="rise [--d:510ms]">
-            Outside work I&apos;m usually hanging out with the family, dialling in coffee, playing the banjo, or walking the dog.
-          </p>
         </div>
       </div>
     </div>
