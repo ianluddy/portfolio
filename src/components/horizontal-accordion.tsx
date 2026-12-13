@@ -142,12 +142,19 @@ export function HorizontalAccordion() {
       </div>
 
       {/* ── Mobile: vertical accordion ── */}
-      <div className="flex md:hidden flex-col w-screen bg-background text-foreground overflow-y-auto">
+      <div className="flex md:hidden flex-col w-screen min-h-dvh bg-background text-foreground">
         {panels.map(({ id, label, Content }, i) => {
           const isActive = activeIndex === i;
 
           return (
-            <div key={id} className="border-b-2 border-foreground last:border-b-0">
+            <div
+              key={id}
+              className="flex flex-col border-b-2 border-foreground last:border-b-0"
+              style={{
+                flexGrow: isActive ? 1 : 0,
+                transition: "flex-grow 0.27s cubic-bezier(0.4, 0, 0.2, 1)",
+              }}
+            >
               <div className="flex items-center">
               <button
                 className={`flex-1 min-w-0 flex items-center gap-3 pl-6 ${i === 0 ? "pr-4" : "pr-6"} py-5 text-left cursor-pointer active:bg-foreground active:text-background`}
@@ -176,6 +183,7 @@ export function HorizontalAccordion() {
               <div
                 style={{
                   display: "grid",
+                  flexGrow: 1,
                   gridTemplateRows: isActive ? "1fr" : "0fr",
                   transition: "grid-template-rows 0.27s cubic-bezier(0.4, 0, 0.2, 1)",
                 }}
