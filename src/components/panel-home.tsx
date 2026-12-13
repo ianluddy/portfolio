@@ -9,7 +9,6 @@ export function PanelHome() {
     <div className="min-h-[calc(100svh-340px)] md:min-h-full flex flex-col px-6 pt-6 pb-10 md:px-14 md:pt-10 md:pb-14">
       <div className="label flex justify-between gap-4 pb-2.5 rule rule-b [--rule:2px]">
         <span>Software Engineer</span>
-        <span className="hidden sm:inline">Since 2008</span>
         <span>Galway, Ireland</span>
       </div>
 
@@ -31,8 +30,8 @@ export function PanelHome() {
         </p>
 
         <dl>
-          <div className="rise rule rule-b rule-md [--d:750ms] md:grid md:grid-cols-[110px_1fr] py-1.5 md:py-2.5">
-            <dt className="sr-only md:not-sr-only label text-subtle pt-0.5">Status</dt>
+          <div className="rise [--d:750ms] py-1.5">
+            <dt className="sr-only">Status</dt>
             <dd className="text-sm font-medium">
               <span className="inline-block w-2 h-2 rounded-full bg-accent mr-2 align-middle" />
               Available for contract work
@@ -41,10 +40,10 @@ export function PanelHome() {
           {links.map(({ label, text, href }, i) => (
             <div
               key={label}
-              className="rise rule rule-b rule-md md:grid md:grid-cols-[110px_1fr] py-1.5 md:py-2.5"
+              className="rise py-1.5"
               style={{ "--d": `${830 + i * 80}ms` } as React.CSSProperties}
             >
-              <dt className="sr-only md:not-sr-only label text-subtle pt-0.5">{label}</dt>
+              <dt className="sr-only">{label}</dt>
               <dd className="text-sm font-medium">
                 <a
                   href={href}
