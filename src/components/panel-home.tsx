@@ -29,7 +29,7 @@ export function PanelHome() {
           Web engineering for products used by millions — Salesforce, Fin, Intercom, Zendesk.
         </p>
 
-        <dl>
+        <dl className="md:text-right">
           <div className="rise [--d:750ms] py-1.5">
             <dt className="sr-only">Status</dt>
             <dd className="text-sm font-medium">
