@@ -129,7 +129,7 @@ const projects: Project[] = [
     url: "https://www.galwayxmassambo.com",
     urlLabel: "galwayxmassambo.com",
     tagline: "Live leaderboard to crown Galway's best Christmas sandwich",
-    metric: "40k+ visits and 10k+ votes in under two weeks",
+    metric: "40k+ visits and 10k+ votes in one week",
     description: [
       "A public vote to find Galway's best Christmas sandwich: 50 cafés, pubs and hotels across 14 towns and villages, with a live leaderboard that updated every couple of seconds, a daily cull down to a Final 10, and an automatic close and podium at 2pm on Christmas Eve. Anti-fraud work included rate limits by device fingerprint and IP and per-sambo vote caps, with every vote kept in Neon Postgres for audit. A server-synced clock meant no device could show results early. An admin suite generated Instagram posts and stories straight from the live data with next/og.",
     ],
