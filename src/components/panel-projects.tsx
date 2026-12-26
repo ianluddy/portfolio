@@ -200,8 +200,8 @@ const projects: Project[] = [
   },
   {
     title: "World Cup Sweepstake",
-    url: "https://project-25tbg.vercel.app",
-    urlLabel: "project-25tbg.vercel.app",
+    url: "https://highstakesfootball.vercel.app",
+    urlLabel: "highstakesfootball.vercel.app",
     tagline: "Live leaderboard for a World Cup 2026 sweepstake",
     metric: "12 players, 48 teams, 104 matches",
     description: [
