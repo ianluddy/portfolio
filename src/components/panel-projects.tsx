@@ -119,7 +119,7 @@ const projects: Project[] = [
     url: "https://cuplift.app/",
     urlLabel: "cuplift.app",
     tagline: "AI-powered filter coffee brewing companion",
-    metric: "15 brewers and 120 grinders supported",
+    metric: "25 brewers and 120 grinders supported",
     description: [
       "A filter coffee companion app — import coffees by pasting a roaster URL or photographing the bag (Claude vision reads the label), then brew, score, and let the recipe engine dial in your parameters over time. Supports AeroPress, V60, Orea, Chemex and more; tracks grind, dose, temperature, water profile, and every sensory note across your brew history.",
     ],
@@ -171,6 +171,7 @@ const projects: Project[] = [
     url: "https://www.hsscu.ie/",
     urlLabel: "hsscu.ie",
     tagline: "WordPress site for Health Services Staffs Credit Union",
+    metric: "10k monthly visitors",
     description: [
       "Modern WordPress platform for the Health Services Staffs Credit Union, covering online banking, loan calculators, and financial resources, with SEO and analytics setup.",
     ],
@@ -181,6 +182,7 @@ const projects: Project[] = [
     url: "https://www.mfcu.ie",
     urlLabel: "mfcu.ie",
     tagline: "Custom WordPress theme with loan calculator",
+    metric: "5k monthly visitors",
     description: [
       "Modern WordPress site for Member First Credit Union, with a custom loan calculator and AWS hosting for speed, scalability, and security.",
     ],
