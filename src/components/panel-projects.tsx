@@ -93,17 +93,6 @@ const projects: Project[] = [
     stack: [".NET", "Microsoft IIS", "SQL Server", "Postman"],
   },
   {
-    title: "Health Connect",
-    url: "https://healthconnect.ie",
-    urlLabel: "healthconnect.ie",
-    tagline: "Healthcare access platform for minority communities in Ireland",
-    metric: "2k monthly visitors",
-    description: [
-      "Health Connect is a multilingual WordPress platform making healthcare services accessible to minority and vulnerable communities across Ireland, with WPML-powered support for Polish, Chinese, Russian, and Arabic, plus Google Maps integration for service locations.",
-    ],
-    stack: ["PHP", "WordPress", "Bootstrap", "Fontawesome", "AWS", "Docker"],
-  },
-  {
     title: "Screenwriter",
     url: "https://www.artsalliancemedia.com/",
     urlLabel: "artsalliancemedia.com",
@@ -113,28 +102,6 @@ const projects: Project[] = [
       "Arts Alliance Media's flagship product — a Theatre Management System running on over 45,000 digital screens globally. I led the team for three years on this Python application with a browser-based front end, integrating with all major projection and audio systems, POS systems, IP cameras, and other cinema hardware.",
     ],
     stack: ["Python", "MongoDB", "Bootstrap", "AWS", "Docker", "Flask", "Django", "SQLAlchemy", "Handlebars"],
-  },
-  {
-    title: "Cuplift",
-    url: "https://cuplift.app/",
-    urlLabel: "cuplift.app",
-    tagline: "AI-powered filter coffee brewing companion",
-    metric: "25 brewers and 120 grinders supported",
-    description: [
-      "A filter coffee companion app — import coffees by pasting a roaster URL or photographing the bag (Claude vision reads the label), then brew, score, and let the recipe engine dial in your parameters over time. Supports AeroPress, V60, Orea, Chemex and more; tracks grind, dose, temperature, water profile, and every sensory note across your brew history.",
-    ],
-    stack: ["Claude Code", "Conductor", "NextJS", "React", "Capacitor iOS", "Tailwind CSS", "Neon Postgres", "Drizzle ORM", "Claude AI", "Vercel"],
-  },
-  {
-    title: "Galway Xmas Sambo",
-    url: "https://www.galwayxmassambo.com",
-    urlLabel: "galwayxmassambo.com",
-    tagline: "Live leaderboard to crown Galway's best Christmas sandwich",
-    metric: "40k+ visits and 10k+ votes in one week",
-    description: [
-      "A public vote to find Galway's best Christmas sandwich: 50 cafés, pubs and hotels across 14 towns and villages, with a live leaderboard that updated every couple of seconds, a daily cull down to a Final 10, and an automatic close and podium at 2pm on Christmas Eve. Anti-fraud work included rate limits by device fingerprint and IP and per-sambo vote caps, with every vote kept in Neon Postgres for audit. A server-synced clock meant no device could show results early. An admin suite generated Instagram posts and stories straight from the live data with next/og.",
-    ],
-    stack: ["Claude Code", "NextJS", "React", "Tailwind CSS", "Neon Postgres", "Vercel", "next/og", "Playwright"],
   },
   {
     title: "Health Services Staffs Credit Union",
@@ -157,6 +124,39 @@ const projects: Project[] = [
       "Modern WordPress site for Member First Credit Union, with a custom loan calculator and AWS hosting for speed, scalability, and security.",
     ],
     stack: ["PHP", "WordPress", "Bootstrap", "AWS", "Docker"],
+  },
+  {
+    title: "Health Connect",
+    url: "https://healthconnect.ie",
+    urlLabel: "healthconnect.ie",
+    tagline: "Healthcare access platform for minority communities in Ireland",
+    metric: "2k monthly visitors",
+    description: [
+      "Health Connect is a multilingual WordPress platform making healthcare services accessible to minority and vulnerable communities across Ireland, with WPML-powered support for Polish, Chinese, Russian, and Arabic, plus Google Maps integration for service locations.",
+    ],
+    stack: ["PHP", "WordPress", "Bootstrap", "Fontawesome", "AWS", "Docker"],
+  },
+  {
+    title: "Cuplift",
+    url: "https://cuplift.app/",
+    urlLabel: "cuplift.app",
+    tagline: "AI-powered filter coffee brewing companion",
+    metric: "25 brewers and 120 grinders supported",
+    description: [
+      "A filter coffee companion app — import coffees by pasting a roaster URL or photographing the bag (Claude vision reads the label), then brew, score, and let the recipe engine dial in your parameters over time. Supports AeroPress, V60, Orea, Chemex and more; tracks grind, dose, temperature, water profile, and every sensory note across your brew history.",
+    ],
+    stack: ["Claude Code", "Conductor", "NextJS", "React", "Capacitor iOS", "Tailwind CSS", "Neon Postgres", "Drizzle ORM", "Claude AI", "Vercel"],
+  },
+  {
+    title: "Galway Xmas Sambo",
+    url: "https://www.galwayxmassambo.com",
+    urlLabel: "galwayxmassambo.com",
+    tagline: "Live leaderboard to crown Galway's best Christmas sandwich",
+    metric: "40k+ visits and 10k+ votes in one week",
+    description: [
+      "A public vote to find Galway's best Christmas sandwich: 50 cafés, pubs and hotels across 14 towns and villages, with a live leaderboard that updated every couple of seconds, a daily cull down to a Final 10, and an automatic close and podium at 2pm on Christmas Eve. Anti-fraud work included rate limits by device fingerprint and IP and per-sambo vote caps, with every vote kept in Neon Postgres for audit. A server-synced clock meant no device could show results early. An admin suite generated Instagram posts and stories straight from the live data with next/og.",
+    ],
+    stack: ["Claude Code", "NextJS", "React", "Tailwind CSS", "Neon Postgres", "Vercel", "next/og", "Playwright"],
   },
   {
     title: "World Cup Sweepstake",
