@@ -126,17 +126,6 @@ const projects: Project[] = [
     stack: ["PHP", "WordPress", "Bootstrap", "AWS", "Docker"],
   },
   {
-    title: "Health Connect",
-    url: "https://healthconnect.ie",
-    urlLabel: "healthconnect.ie",
-    tagline: "Healthcare access platform for minority communities in Ireland",
-    metric: "2k monthly visitors",
-    description: [
-      "Health Connect is a multilingual WordPress platform making healthcare services accessible to minority and vulnerable communities across Ireland, with WPML-powered support for Polish, Chinese, Russian, and Arabic, plus Google Maps integration for service locations.",
-    ],
-    stack: ["PHP", "WordPress", "Bootstrap", "Fontawesome", "AWS", "Docker"],
-  },
-  {
     title: "Cuplift",
     url: "https://cuplift.app/",
     urlLabel: "cuplift.app",
@@ -174,10 +163,22 @@ const projects: Project[] = [
     url: "https://www.dylanluddy.com",
     urlLabel: "dylanluddy.com",
     tagline: "Portfolio site for a digital marketer in London",
+    metric: "Content managed in Sanity, no code needed",
     description: [
       "Portfolio site for Dylan Luddy, a digital marketer based in London, showcasing his experience across SEO, paid media, and growth strategy — built with Next.js, Tailwind CSS, and Sanity CMS on Vercel.",
     ],
     stack: ["Claude Code", "Claude Design", "NextJS", "React", "Tailwind CSS", "Sanity CMS", "Vercel"],
+  },
+  {
+    title: "Health Connect",
+    url: "https://healthconnect.ie",
+    urlLabel: "healthconnect.ie",
+    tagline: "Healthcare access platform for minority communities in Ireland",
+    metric: "2k monthly visitors",
+    description: [
+      "Health Connect is a multilingual WordPress platform making healthcare services accessible to minority and vulnerable communities across Ireland, with WPML-powered support for Polish, Chinese, Russian, and Arabic, plus Google Maps integration for service locations.",
+    ],
+    stack: ["PHP", "WordPress", "Bootstrap", "Fontawesome", "AWS", "Docker"],
   },
   {
     title: "Ian & Claire",
