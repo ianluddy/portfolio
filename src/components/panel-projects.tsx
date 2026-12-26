@@ -130,7 +130,7 @@ const projects: Project[] = [
     url: "https://cuplift.app/",
     urlLabel: "cuplift.app",
     tagline: "AI-powered filter coffee brewing companion",
-    metric: "25 brewers and 120 grinders supported",
+    metric: "On iOS & Android · 25 brewers and 120 grinders supported",
     description: [
       "A filter coffee companion app — import coffees by pasting a roaster URL or photographing the bag (Claude vision reads the label), then brew, score, and let the recipe engine dial in your parameters over time. Supports AeroPress, V60, Orea, Chemex and more; tracks grind, dose, temperature, water profile, and every sensory note across your brew history.",
     ],
