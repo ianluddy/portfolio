@@ -137,6 +137,28 @@ const projects: Project[] = [
     stack: ["Claude Code", "NextJS", "React", "Tailwind CSS", "Neon Postgres", "Vercel", "next/og", "Playwright"],
   },
   {
+    title: "Health Services Staffs Credit Union",
+    url: "https://www.hsscu.ie/",
+    urlLabel: "hsscu.ie",
+    tagline: "WordPress site for Health Services Staffs Credit Union",
+    metric: "10k monthly visitors",
+    description: [
+      "Modern WordPress platform for the Health Services Staffs Credit Union, covering online banking, loan calculators, and financial resources, with SEO and analytics setup.",
+    ],
+    stack: ["PHP", "WordPress", "WPEngine", "Bootstrap", "Slick Slider", "AWS", "Docker"],
+  },
+  {
+    title: "Member First Credit Union",
+    url: "https://www.mfcu.ie",
+    urlLabel: "mfcu.ie",
+    tagline: "Custom WordPress theme with loan calculator",
+    metric: "5k monthly visitors",
+    description: [
+      "Modern WordPress site for Member First Credit Union, with a custom loan calculator and AWS hosting for speed, scalability, and security.",
+    ],
+    stack: ["PHP", "WordPress", "Bootstrap", "AWS", "Docker"],
+  },
+  {
     title: "Dylan Luddy",
     url: "https://www.dylanluddy.com",
     urlLabel: "dylanluddy.com",
@@ -165,28 +187,6 @@ const projects: Project[] = [
       "Fast, responsive Next.js site for a baking business, with Formik-powered order and inquiry forms and Sentry for error tracking.",
     ],
     stack: ["NextJS", "React", "Google Fonts", "Google Maps", "Sentry", "Formik", "Etsy"],
-  },
-  {
-    title: "Health Services Staffs Credit Union",
-    url: "https://www.hsscu.ie/",
-    urlLabel: "hsscu.ie",
-    tagline: "WordPress site for Health Services Staffs Credit Union",
-    metric: "10k monthly visitors",
-    description: [
-      "Modern WordPress platform for the Health Services Staffs Credit Union, covering online banking, loan calculators, and financial resources, with SEO and analytics setup.",
-    ],
-    stack: ["PHP", "WordPress", "WPEngine", "Bootstrap", "Slick Slider", "AWS", "Docker"],
-  },
-  {
-    title: "Member First Credit Union",
-    url: "https://www.mfcu.ie",
-    urlLabel: "mfcu.ie",
-    tagline: "Custom WordPress theme with loan calculator",
-    metric: "5k monthly visitors",
-    description: [
-      "Modern WordPress site for Member First Credit Union, with a custom loan calculator and AWS hosting for speed, scalability, and security.",
-    ],
-    stack: ["PHP", "WordPress", "Bootstrap", "AWS", "Docker"],
   },
   {
     title: "Sparebace",
