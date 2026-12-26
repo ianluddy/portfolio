@@ -134,7 +134,7 @@ const projects: Project[] = [
     description: [
       "A filter coffee companion app — import coffees by pasting a roaster URL or photographing the bag (Claude vision reads the label), then brew, score, and let the recipe engine dial in your parameters over time. Supports AeroPress, V60, Orea, Chemex and more; tracks grind, dose, temperature, water profile, and every sensory note across your brew history.",
     ],
-    stack: ["Claude Code", "Conductor", "NextJS", "React", "Capacitor iOS", "Tailwind CSS", "Neon Postgres", "Drizzle ORM", "Claude AI", "Vercel"],
+    stack: ["Claude Code", "Conductor", "NextJS", "React", "Capacitor (iOS & Android)", "Tailwind CSS", "Neon Postgres", "Drizzle ORM", "Claude AI", "Vercel"],
   },
   {
     title: "Galway Xmas Sambo",
