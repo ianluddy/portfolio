@@ -159,6 +159,17 @@ const projects: Project[] = [
     stack: ["PHP", "WordPress", "Bootstrap", "AWS", "Docker"],
   },
   {
+    title: "World Cup Sweepstake",
+    url: "https://highstakesfootball.vercel.app",
+    urlLabel: "highstakesfootball.vercel.app",
+    tagline: "Live leaderboard for a World Cup 2026 sweepstake",
+    metric: "Spain crowned champions · Dave won the sweepstake with 88 points",
+    description: [
+      "Live leaderboard for a 12-person FIFA World Cup 2026 sweepstake, where each player drew four teams and scored by Big Game Hunting rules: more points for wins in later rounds, plus a bonus for beating a top 8 seed. Results, fixtures and live scores came from the football-data.org API, with standings, prize pot, fixtures and match status updated as games were played. Built with Next.js and Tailwind CSS on Vercel.",
+    ],
+    stack: ["Claude Code", "NextJS", "React", "Tailwind CSS", "football-data.org API", "Vercel"],
+  },
+  {
     title: "Dylan Luddy",
     url: "https://www.dylanluddy.com",
     urlLabel: "dylanluddy.com",
@@ -197,17 +208,6 @@ const projects: Project[] = [
       "Built in response to a Barespace challenge — 'Transform the way salon bookings are made' — Sparebace is a voice-enabled chatbot booking experience built with Next.js 14, Prisma, PostgreSQL, and Stripe, deployed on Vercel with NeonDB for serverless database hosting.",
     ],
     stack: ["Claude Code", "Cursor", "Vercel", "NextJS", "React", "Prisma", "NeonDB", "PostgreSQL", "Stripe"],
-  },
-  {
-    title: "World Cup Sweepstake",
-    url: "https://highstakesfootball.vercel.app",
-    urlLabel: "highstakesfootball.vercel.app",
-    tagline: "Live leaderboard for a World Cup 2026 sweepstake",
-    metric: "Spain crowned champions · Dave won the sweepstake with 88 points",
-    description: [
-      "Live leaderboard for a 12-person FIFA World Cup 2026 sweepstake, where each player drew four teams and scored by Big Game Hunting rules: more points for wins in later rounds, plus a bonus for beating a top 8 seed. Results, fixtures and live scores came from the football-data.org API, with standings, prize pot, fixtures and match status updated as games were played. Built with Next.js and Tailwind CSS on Vercel.",
-    ],
-    stack: ["Claude Code", "NextJS", "React", "Tailwind CSS", "football-data.org API", "Vercel"],
   },
 ];
 
