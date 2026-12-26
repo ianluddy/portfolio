@@ -198,6 +198,17 @@ const projects: Project[] = [
     ],
     stack: ["Claude Code", "Cursor", "Vercel", "NextJS", "React", "Prisma", "NeonDB", "PostgreSQL", "Stripe"],
   },
+  {
+    title: "World Cup Sweepstake",
+    url: "https://project-25tbg.vercel.app",
+    urlLabel: "project-25tbg.vercel.app",
+    tagline: "Live leaderboard for a World Cup 2026 sweepstake",
+    metric: "12 players, 48 teams, 104 matches",
+    description: [
+      "Live leaderboard for a 12-person FIFA World Cup 2026 sweepstake, where each player drew four teams and scored by Big Game Hunting rules: more points for wins in later rounds, plus a bonus for beating a top 8 seed. Results, fixtures and live scores came from the football-data.org API, with standings, prize pot, fixtures and match status updated as games were played. Built with Next.js and Tailwind CSS on Vercel.",
+    ],
+    stack: ["Claude Code", "NextJS", "React", "Tailwind CSS", "football-data.org API", "Vercel"],
+  },
 ];
 
 export function PanelProjects({ isActive }: { isActive?: boolean }) {
